@@ -1,0 +1,21 @@
+{
+  "name": "منظم الجدول الأسبوعي حسب فترات العمل",
+  "short_name": "جدولي",
+  "description": "منظم الجدول الأسبوعي حسب فترات العمل (Shifts)",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "lang": "ar",
+  "dir": "rtl",
+  "background_color": "#090d16",
+  "theme_color": "#090d16",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

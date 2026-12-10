@@ -1,0 +1,2328 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="dark"><head><meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منظم الجدول الأسبوعي حسب فترات العمل (Shifts)</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts Cairo -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        cairo: ['Cairo', 'sans-serif'],
+                    },
+                    colors: {
+                        darkBg: '#090d16',
+                        cardBg: '#111827',
+                        cardBorder: '#1f293d',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #090d16;
+            color: #f3f4f6;
+        }
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 7px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #111827;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #374151;
+            border-radius: 4px;
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.relative{position:relative}.inset-0{inset:0px}.bottom-5{bottom:1.25rem}.left-5{left:1.25rem}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-1\.5{height:0.375rem}.h-2{height:0.5rem}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-full{height:100%}.min-h-screen{min-height:100vh}.w-2{width:0.5rem}.w-4{width:1rem}.w-full{width:100%}.w-12{width:3rem}.w-14{width:3.5rem}.w-3\.5{width:0.875rem}.min-w-\[980px\]{min-width:980px}.max-w-\[1440px\]{max-width:1440px}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.border-collapse{border-collapse:collapse}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-3\.5{gap:0.875rem}.gap-4{gap:1rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.divide-y > :not([hidden]) ~ :not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px * calc(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px * var(--tw-divide-y-reverse))}.divide-slate-800\/80 > :not([hidden]) ~ :not([hidden]){border-color:rgb(30 41 59 / 0.8)}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.whitespace-nowrap{white-space:nowrap}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-l{border-left-width:1px}.border-amber-500\/30{border-color:rgb(245 158 11 / 0.3)}.border-blue-400{--tw-border-opacity:1;border-color:rgb(96 165 250 / var(--tw-border-opacity, 1))}.border-cardBorder{--tw-border-opacity:1;border-color:rgb(31 41 61 / var(--tw-border-opacity, 1))}.border-emerald-400{--tw-border-opacity:1;border-color:rgb(52 211 153 / var(--tw-border-opacity, 1))}.border-emerald-500\/20{border-color:rgb(16 185 129 / 0.2)}.border-emerald-500\/25{border-color:rgb(16 185 129 / 0.25)}.border-emerald-500\/30{border-color:rgb(16 185 129 / 0.3)}.border-emerald-500\/50{border-color:rgb(16 185 129 / 0.5)}.border-indigo-500\/30{border-color:rgb(99 102 241 / 0.3)}.border-rose-500\/30{border-color:rgb(244 63 94 / 0.3)}.border-rose-500\/40{border-color:rgb(244 63 94 / 0.4)}.border-sky-500\/25{border-color:rgb(14 165 233 / 0.25)}.border-sky-500\/30{border-color:rgb(14 165 233 / 0.3)}.border-slate-600{--tw-border-opacity:1;border-color:rgb(71 85 105 / var(--tw-border-opacity, 1))}.border-slate-700{--tw-border-opacity:1;border-color:rgb(51 65 85 / var(--tw-border-opacity, 1))}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59 / var(--tw-border-opacity, 1))}.border-amber-400{--tw-border-opacity:1;border-color:rgb(251 191 36 / var(--tw-border-opacity, 1))}.border-emerald-500\/35{border-color:rgb(16 185 129 / 0.35)}.border-indigo-500\/35{border-color:rgb(99 102 241 / 0.35)}.border-rose-500\/35{border-color:rgb(244 63 94 / 0.35)}.border-sky-500\/35{border-color:rgb(14 165 233 / 0.35)}.border-slate-800\/60{border-color:rgb(30 41 59 / 0.6)}.border-amber-500\/50{border-color:rgb(245 158 11 / 0.5)}.border-rose-500\/50{border-color:rgb(244 63 94 / 0.5)}.border-rose-400{--tw-border-opacity:1;border-color:rgb(251 113 133 / var(--tw-border-opacity, 1))}.border-sky-400{--tw-border-opacity:1;border-color:rgb(56 189 248 / var(--tw-border-opacity, 1))}.border-indigo-400{--tw-border-opacity:1;border-color:rgb(129 140 248 / var(--tw-border-opacity, 1))}.bg-amber-500\/15{background-color:rgb(245 158 11 / 0.15)}.bg-black\/25{background-color:rgb(0 0 0 / 0.25)}.bg-black\/75{background-color:rgb(0 0 0 / 0.75)}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.bg-cardBg{--tw-bg-opacity:1;background-color:rgb(17 24 39 / var(--tw-bg-opacity, 1))}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153 / var(--tw-bg-opacity, 1))}.bg-emerald-500\/10{background-color:rgb(16 185 129 / 0.1)}.bg-emerald-500\/15{background-color:rgb(16 185 129 / 0.15)}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-indigo-400{--tw-bg-opacity:1;background-color:rgb(129 140 248 / var(--tw-bg-opacity, 1))}.bg-indigo-500\/15{background-color:rgb(99 102 241 / 0.15)}.bg-rose-400{--tw-bg-opacity:1;background-color:rgb(251 113 133 / var(--tw-bg-opacity, 1))}.bg-rose-500\/15{background-color:rgb(244 63 94 / 0.15)}.bg-rose-500\/20{background-color:rgb(244 63 94 / 0.2)}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72 / var(--tw-bg-opacity, 1))}.bg-sky-400{--tw-bg-opacity:1;background-color:rgb(56 189 248 / var(--tw-bg-opacity, 1))}.bg-sky-500\/15{background-color:rgb(14 165 233 / 0.15)}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-slate-900\/60{background-color:rgb(15 23 42 / 0.6)}.bg-slate-900\/80{background-color:rgb(15 23 42 / 0.8)}.bg-slate-900\/90{background-color:rgb(15 23 42 / 0.9)}.bg-slate-950{--tw-bg-opacity:1;background-color:rgb(2 6 23 / var(--tw-bg-opacity, 1))}.bg-amber-500\/10{background-color:rgb(245 158 11 / 0.1)}.bg-amber-500\/20{background-color:rgb(245 158 11 / 0.2)}.bg-emerald-500\/20{background-color:rgb(16 185 129 / 0.2)}.bg-emerald-950\/50{background-color:rgb(2 44 34 / 0.5)}.bg-slate-900\/30{background-color:rgb(15 23 42 / 0.3)}.bg-slate-900\/40{background-color:rgb(15 23 42 / 0.4)}.bg-amber-950\/50{background-color:rgb(69 26 3 / 0.5)}.bg-rose-950\/50{background-color:rgb(76 5 25 / 0.5)}.bg-sky-500\/20{background-color:rgb(14 165 233 / 0.2)}.bg-indigo-500\/20{background-color:rgb(99 102 241 / 0.2)}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-emerald-600{--tw-gradient-from:#059669 var(--tw-gradient-from-position);--tw-gradient-to:rgb(5 150 105 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-teal-400{--tw-gradient-to:rgb(45 212 191 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #2dd4bf var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-sky-400{--tw-gradient-to:#38bdf8 var(--tw-gradient-to-position)}.p-0\.5{padding:0.125rem}.p-2{padding:0.5rem}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-1\.5{padding:0.375rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.pb-1{padding-bottom:0.25rem}.pb-16{padding-bottom:4rem}.pb-3{padding-bottom:0.75rem}.pt-1{padding-top:0.25rem}.pt-2{padding-top:0.5rem}.pt-5{padding-top:1.25rem}.text-center{text-align:center}.text-right{text-align:right}.align-top{vertical-align:top}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-normal{font-weight:400}.font-semibold{font-weight:600}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.leading-snug{line-height:1.375}.tracking-wide{letter-spacing:0.025em}.text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36 / var(--tw-text-opacity, 1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183 / var(--tw-text-opacity, 1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153 / var(--tw-text-opacity, 1))}.text-emerald-500{--tw-text-opacity:1;color:rgb(16 185 129 / var(--tw-text-opacity, 1))}.text-indigo-300{--tw-text-opacity:1;color:rgb(165 180 252 / var(--tw-text-opacity, 1))}.text-rose-300{--tw-text-opacity:1;color:rgb(253 164 175 / var(--tw-text-opacity, 1))}.text-rose-400{--tw-text-opacity:1;color:rgb(251 113 133 / var(--tw-text-opacity, 1))}.text-sky-300{--tw-text-opacity:1;color:rgb(125 211 252 / var(--tw-text-opacity, 1))}.text-sky-400{--tw-text-opacity:1;color:rgb(56 189 248 / var(--tw-text-opacity, 1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-amber-200{--tw-text-opacity:1;color:rgb(253 230 138 / var(--tw-text-opacity, 1))}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.text-emerald-200{--tw-text-opacity:1;color:rgb(167 243 208 / var(--tw-text-opacity, 1))}.text-indigo-200{--tw-text-opacity:1;color:rgb(199 210 254 / var(--tw-text-opacity, 1))}.text-rose-200{--tw-text-opacity:1;color:rgb(254 205 211 / var(--tw-text-opacity, 1))}.text-sky-200{--tw-text-opacity:1;color:rgb(186 230 253 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.line-through{-webkit-text-decoration-line:line-through;text-decoration-line:line-through}.opacity-75{opacity:0.75}.opacity-80{opacity:0.8}.opacity-85{opacity:0.85}.opacity-70{opacity:0.7}.opacity-60{opacity:0.6}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-blue-900\/30{--tw-shadow-color:rgb(30 58 138 / 0.3);--tw-shadow:var(--tw-shadow-colored)}.shadow-emerald-900\/30{--tw-shadow-color:rgb(6 78 59 / 0.3);--tw-shadow:var(--tw-shadow-colored)}.shadow-amber-500\/10{--tw-shadow-color:rgb(245 158 11 / 0.1);--tw-shadow:var(--tw-shadow-colored)}.shadow-emerald-500\/10{--tw-shadow-color:rgb(16 185 129 / 0.1);--tw-shadow:var(--tw-shadow-colored)}.shadow-rose-500\/10{--tw-shadow-color:rgb(244 63 94 / 0.1);--tw-shadow:var(--tw-shadow-colored)}.shadow-sky-500\/10{--tw-shadow-color:rgb(14 165 233 / 0.1);--tw-shadow:var(--tw-shadow-colored)}.shadow-indigo-500\/10{--tw-shadow-color:rgb(99 102 241 / 0.1);--tw-shadow:var(--tw-shadow-colored)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-500{transition-duration:500ms}.hover\:border-slate-700:hover{--tw-border-opacity:1;border-color:rgb(51 65 85 / var(--tw-border-opacity, 1))}.hover\:border-emerald-400:hover{--tw-border-opacity:1;border-color:rgb(52 211 153 / var(--tw-border-opacity, 1))}.hover\:border-indigo-400:hover{--tw-border-opacity:1;border-color:rgb(129 140 248 / var(--tw-border-opacity, 1))}.hover\:border-rose-400:hover{--tw-border-opacity:1;border-color:rgb(251 113 133 / var(--tw-border-opacity, 1))}.hover\:border-sky-400:hover{--tw-border-opacity:1;border-color:rgb(56 189 248 / var(--tw-border-opacity, 1))}.hover\:bg-blue-500:hover{--tw-bg-opacity:1;background-color:rgb(59 130 246 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-500:hover{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-500:hover{--tw-bg-opacity:1;background-color:rgb(244 63 94 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-500\/30:hover{background-color:rgb(244 63 94 / 0.3)}.hover\:bg-slate-700:hover{--tw-bg-opacity:1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-500\/10:hover{background-color:rgb(244 63 94 / 0.1)}.hover\:bg-slate-900\/40:hover{background-color:rgb(15 23 42 / 0.4)}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:text-rose-400:hover{--tw-text-opacity:1;color:rgb(251 113 133 / var(--tw-text-opacity, 1))}.hover\:text-slate-200:hover{--tw-text-opacity:1;color:rgb(226 232 240 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.focus\:border-emerald-400:focus{--tw-border-opacity:1;border-color:rgb(52 211 153 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-0:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(0px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}@media (min-width: 640px){.sm\:inline{display:inline}.sm\:flex-none{flex:none}.sm\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:p-5{padding:1.25rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}}@media (min-width: 768px){.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}}@media (min-width: 1024px){.lg\:col-span-5{grid-column:span 5 / span 5}.lg\:col-span-7{grid-column:span 7 / span 7}.lg\:hidden{display:none}.lg\:w-auto{width:auto}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:flex-row{flex-direction:row}.lg\:items-center{align-items:center}}@media (min-width: 1280px){.xl\:flex-row{flex-direction:row}.xl\:items-center{align-items:center}}</style><link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon.svg"><meta name="theme-color" content="#090d16"><meta name="mobile-web-app-capable" content="yes"></head>
+<body class="min-h-screen pb-16 px-3 sm:px-6 text-slate-200">
+
+    <div class="max-w-[1440px] mx-auto pt-5 space-y-5">
+
+        <!-- Header -->
+        <header class="bg-cardBg p-5 rounded-2xl border border-cardBorder shadow-2xl flex flex-col lg:flex-row justify-between items-start lg:items-center gap-4">
+            <div class="flex items-center gap-3.5">
+                <div class="p-3.5 bg-emerald-500/10 rounded-xl text-emerald-400 text-2xl border border-emerald-500/20">
+                    <i class="fa-solid fa-calendar-week"></i>
+                </div>
+                <div>
+                    <h1 class="text-xl sm:text-2xl font-black text-white">منظم الجدول الأسبوعي حسب فترات العمل (Shifts)</h1>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-1">
+                        توزيع ذكي لساعات العمل والطريق (1.5 ساعة × 2) واستغلال أوقات الفراغ للنوم، التداول، وتعلم الإنجليزية — <span class="text-emerald-400 font-bold">قابل للتعديل بالكامل</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2.5 w-full lg:w-auto">
+                <button onclick="downloadScheduleHTML()" class="flex-1 sm:flex-none bg-blue-600 hover:bg-blue-500 text-white px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold border border-blue-400 transition flex items-center justify-center gap-2 shadow-lg shadow-blue-900/30">
+                    <i class="fa-solid fa-download"></i> حفظ المنصة على جهازك
+                </button>
+                <button onclick="openAddRowModal()" class="flex-1 sm:flex-none bg-emerald-600 hover:bg-emerald-500 text-white px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold border border-emerald-400 transition flex items-center justify-center gap-2 shadow-lg shadow-emerald-900/30">
+                    <i class="fa-solid fa-plus"></i> إضافة فترة زمنية
+                </button>
+                <button onclick="openResetModal()" class="flex-1 sm:flex-none bg-rose-500/20 hover:bg-rose-500/30 text-rose-300 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold border border-rose-500/40 transition flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-rotate-right"></i> استعادة الافتراضي
+                </button>
+            </div>
+        </header>
+
+        <!-- 3 Main Shift Pages / Tabs -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+            <button onclick="switchShift('morning')" id="btn-shift-morning" class="p-4 rounded-2xl border-2 text-right transition flex items-center justify-between gap-3 bg-cardBg border-cardBorder text-slate-400 hover:border-slate-700 hover:text-slate-200">
+                <div>
+                    <div class="flex items-center gap-2">
+                        <span class="text-lg">☀️</span>
+                        <span class="font-black text-sm sm:text-base">الصفحة 1: أسبوع الصباح</span>
+                    </div>
+                    <div class="text-xs opacity-80 mt-1 font-semibold">العمل: 06:00 - 14:00 | الطريق: 04:30 و 14:00</div>
+                </div>
+                <span class="text-xs font-black px-2.5 py-1 rounded-lg bg-black/25">تداول المساء</span>
+            </button>
+
+            <button onclick="switchShift('afternoon')" id="btn-shift-afternoon" class="p-4 rounded-2xl border-2 text-right transition flex items-center justify-between gap-3 bg-cardBg border-cardBorder text-slate-400 hover:border-slate-700 hover:text-slate-200">
+                <div>
+                    <div class="flex items-center gap-2">
+                        <span class="text-lg">🌤️</span>
+                        <span class="font-black text-sm sm:text-base">الصفحة 2: أسبوع العشية</span>
+                    </div>
+                    <div class="text-xs opacity-80 mt-1 font-semibold">العمل: 14:00 - 22:00 | الطريق: 12:30 و 22:00</div>
+                </div>
+                <span class="text-xs font-black px-2.5 py-1 rounded-lg bg-black/25">تداول الصباح</span>
+            </button>
+
+            <button onclick="switchShift('night')" id="btn-shift-night" class="p-4 rounded-2xl border-2 text-right transition flex items-center justify-between gap-3 bg-indigo-500/20 border-indigo-400 text-indigo-200 shadow-lg shadow-indigo-500/10">
+                <div>
+                    <div class="flex items-center gap-2">
+                        <span class="text-lg">🌙</span>
+                        <span class="font-black text-sm sm:text-base">الصفحة 3: أسبوع الليل</span>
+                    </div>
+                    <div class="text-xs opacity-80 mt-1 font-semibold">العمل: 22:00 - 06:00 | الطريق: 20:30 و 06:00</div>
+                </div>
+                <span class="text-xs font-black px-2.5 py-1 rounded-lg bg-black/25">تداول العصر</span>
+            </button>
+        </div>
+
+        <!-- Shift Strategy Tip + Color Legend + View Filter -->
+        <div class="bg-cardBg p-4 rounded-2xl border border-cardBorder shadow-xl flex flex-col xl:flex-row justify-between items-start xl:items-center gap-4">
+            <!-- Dynamic Shift Summary -->
+            <div class="flex items-start sm:items-center gap-3">
+                <span class="p-2.5 bg-amber-500/15 text-amber-400 rounded-xl border border-amber-500/30 text-lg">
+                    <i class="fa-solid fa-lightbulb"></i>
+                </span>
+                <div>
+                    <div id="shift-banner-title" class="text-xs sm:text-sm font-black text-white">🌙 أسبوع الليل (العمل: 22:00 - 06:00 | الطريق: 20:30 و 06:00)</div>
+                    <div id="shift-banner-desc" class="text-xs text-slate-400 mt-0.5">الأولوية للنوم العميق فور العودة صباحاً (08:00 - 15:30)، ثم التداول في جلسة نيويورك العصرية (16:30 - 19:30) والإنجليزية قبل الانطلاق للعمل.</div>
+                </div>
+            </div>
+
+            <!-- Color Legend -->
+            <div class="flex flex-wrap items-center gap-2 text-[11px] font-bold">
+                <span class="px-2.5 py-1 rounded-lg bg-rose-500/15 text-rose-300 border border-rose-500/30 flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-rose-400"></span> العمل والطريق
+                </span>
+                <span class="px-2.5 py-1 rounded-lg bg-indigo-500/15 text-indigo-300 border border-indigo-500/30 flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-indigo-400"></span> النوم والراحة
+                </span>
+                <span class="px-2.5 py-1 rounded-lg bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400"></span> التداول والتحليل
+                </span>
+                <span class="px-2.5 py-1 rounded-lg bg-sky-500/15 text-sky-300 border border-sky-500/30 flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-sky-400"></span> الإنجليزية وتطوير الذات
+                </span>
+            </div>
+        </div>
+
+        <!-- New Additions Grid: Market & Mental Check + Weekly Consistency -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+
+            <!-- 1. إشارة الجاهزية للتداول (Market & Mental Check) -->
+            <div class="lg:col-span-7 bg-cardBg p-4 sm:p-5 rounded-2xl border border-cardBorder shadow-xl space-y-4">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-800 pb-3">
+                    <div class="flex items-center gap-2.5">
+                        <span class="p-2 bg-emerald-500/15 text-emerald-400 rounded-xl border border-emerald-500/30">
+                            <i class="fa-solid fa-traffic-light"></i>
+                        </span>
+                        <div>
+                            <h2 class="text-sm sm:text-base font-black text-white">إشارة الجاهزية للتداول (Market &amp; Mental Check)</h2>
+                            <p class="text-[11px] text-slate-400">افحص تركيزك وطاقتك قبل فتح الشارت لحماية رأس مالك بعد العمل</p>
+                        </div>
+                    </div>
+
+                    <!-- Day selector for Mental Check -->
+                    <div class="flex items-center gap-1.5">
+                        <span class="text-[11px] text-slate-400 font-bold">اليوم:</span>
+                        <select id="mental-day-select" onchange="changeMentalCheckDay(this.value)" class="bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1 text-xs font-bold text-white focus:outline-none focus:border-emerald-400">
+                            <option value="Mon">الإثنين</option>
+                            <option value="Tue">الثلاثاء</option>
+                            <option value="Wed">الأربعاء</option>
+                            <option value="Thu">الخميس</option>
+                            <option value="Fri">الجمعة</option>
+                            <option value="Sat">السبت 🛑</option>
+                            <option value="Sun">الأحد 📈</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Mental Energy Selector -->
+                <div class="space-y-2">
+                    <div class="text-xs font-bold text-slate-300">1. حالة الطاقة والتركيز الذهني اليوم:</div>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                        <button type="button" onclick="setMentalEnergy('high')" id="btn-energy-high" class="p-2.5 rounded-xl border text-right transition flex items-center gap-2 text-xs font-bold bg-emerald-500/20 border-emerald-400 text-emerald-200 shadow-md shadow-emerald-500/10">
+                            <span class="text-base">🟢</span>
+                            <div>
+                                <div>ذهن صافٍ وطاقة عالية</div>
+                                <div class="text-[10px] opacity-75 font-normal">جاهز للتداول المنضبط</div>
+                            </div>
+                        </button>
+                        <button type="button" onclick="setMentalEnergy('medium')" id="btn-energy-medium" class="p-2.5 rounded-xl border text-right transition flex items-center gap-2 text-xs font-bold bg-slate-900/90 border-slate-800 text-slate-400 hover:border-slate-700 hover:text-slate-200">
+                            <span class="text-base">🟡</span>
+                            <div>
+                                <div>تركيز متوسط</div>
+                                <div class="text-[10px] opacity-75 font-normal">أقصى حد صفقتين وبحذر</div>
+                            </div>
+                        </button>
+                        <button type="button" onclick="setMentalEnergy('low')" id="btn-energy-low" class="p-2.5 rounded-xl border text-right transition flex items-center gap-2 text-xs font-bold bg-slate-900/90 border-slate-800 text-slate-400 hover:border-slate-700 hover:text-slate-200">
+                            <span class="text-base">🔴</span>
+                            <div>
+                                <div>تعب شديد بعد العمل</div>
+                                <div class="text-[10px] opacity-75 font-normal">ممنوع التداول - الأولوية للنوم</div>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Quick Discipline Toggles -->
+                <div class="space-y-2">
+                    <div class="text-xs font-bold text-slate-300">2. فحص السوق والانضباط السريع:</div>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
+                        <label class="flex items-center gap-2 p-2.5 rounded-xl bg-slate-900/90 border border-slate-800 cursor-pointer hover:border-slate-700 transition">
+                            <input type="checkbox" id="chk-session" onchange="toggleMentalCheckItem('sessionActive')" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-4 h-4">
+                            <span class="font-semibold text-slate-200 leading-tight">التوقيت ضمن جلسة نشطة (لندن / نيويورك)؟</span>
+                        </label>
+                        <label class="flex items-center gap-2 p-2.5 rounded-xl bg-slate-900/90 border border-slate-800 cursor-pointer hover:border-slate-700 transition">
+                            <input type="checkbox" id="chk-losslimit" onchange="toggleMentalCheckItem('lossLimitOk')" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-4 h-4">
+                            <span class="font-semibold text-slate-200 leading-tight">حد الخسارتين المتتاليتين (2/0) سليم؟</span>
+                        </label>
+                        <label class="flex items-center gap-2 p-2.5 rounded-xl bg-slate-900/90 border border-slate-800 cursor-pointer hover:border-slate-700 transition">
+                            <input type="checkbox" id="chk-calm" onchange="toggleMentalCheckItem('calmState')" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-4 h-4">
+                            <span class="font-semibold text-slate-200 leading-tight">هادئ وبدون ضغط نفسي أو استعجال؟</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Dynamic Signal Result Banner -->
+                <div id="mental-signal-banner" class="p-3 rounded-xl border bg-emerald-950/50 border-emerald-500/50 text-emerald-200 text-xs sm:text-sm font-black flex items-center justify-between gap-2 transition-all">
+                    <span id="mental-signal-text">🟢 إشارة خضراء: جاهز للتداول المنضبط</span>
+                    <span id="mental-signal-sub" class="text-[11px] font-bold opacity-85 hidden sm:inline">التزم بالخطة ووقف الخسارة</span>
+                </div>
+            </div>
+
+            <!-- 2. مؤشر الالتزام الأسبوعي (Weekly Consistency) -->
+            <div class="lg:col-span-5 bg-cardBg p-4 sm:p-5 rounded-2xl border border-cardBorder shadow-xl flex flex-col justify-between space-y-4">
+                <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+                    <div class="flex items-center gap-2.5">
+                        <span class="p-2 bg-sky-500/15 text-sky-400 rounded-xl border border-sky-500/30">
+                            <i class="fa-solid fa-chart-pie"></i>
+                        </span>
+                        <div>
+                            <h2 class="text-sm sm:text-base font-black text-white">مؤشر الالتزام الأسبوعي (Weekly Consistency)</h2>
+                            <p id="consistency-shift-label" class="text-[11px] text-slate-400">أسبوع الليل (22:00 - 06:00)</p>
+                        </div>
+                    </div>
+                    <span id="consistency-percent-badge" class="text-base sm:text-lg font-black text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 px-3 py-1 rounded-xl">0%</span>
+                </div>
+
+                <!-- Overall Weekly Bar -->
+                <div class="space-y-1.5">
+                    <div class="flex justify-between text-xs font-bold">
+                        <span class="text-slate-300">نسبة إنجاز مهام الأسبوع الكلية</span>
+                        <span id="consistency-fraction" class="text-slate-400">0 / 52 فترة</span>
+                    </div>
+                    <div class="w-full bg-slate-900 h-3.5 rounded-full overflow-hidden border border-slate-800 p-0.5">
+                        <div id="consistency-progress-bar" class="bg-gradient-to-r from-emerald-600 via-teal-400 to-sky-400 h-full rounded-full transition-all duration-500" style="width: 0%;"></div>
+                    </div>
+                </div>
+
+                <!-- Key Habits Breakdown: Trading & English -->
+                <div class="grid grid-cols-2 gap-3">
+                    <div class="bg-slate-900/90 p-3 rounded-xl border border-emerald-500/25 space-y-1">
+                        <div class="flex items-center justify-between text-[11px] font-bold text-emerald-300">
+                            <span>📈 انضباط التداول والمراجعة</span>
+                            <span id="habit-trading-count" class="font-black">0/8</span>
+                        </div>
+                        <div class="w-full bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                            <div id="habit-trading-bar" class="bg-emerald-400 h-full rounded-full transition-all duration-500" style="width: 0%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-900/90 p-3 rounded-xl border border-sky-500/25 space-y-1">
+                        <div class="flex items-center justify-between text-[11px] font-bold text-sky-300">
+                            <span>🇬🇧 الإنجليزية (30 دقيقة)</span>
+                            <span id="habit-english-count" class="font-black">0/7</span>
+                        </div>
+                        <div class="w-full bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                            <div id="habit-english-bar" class="bg-sky-400 h-full rounded-full transition-all duration-500" style="width: 0%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Supportive Status Message -->
+                <div id="consistency-message-box" class="p-3 rounded-xl bg-slate-900/80 border border-slate-800 text-xs font-bold text-slate-300 flex items-center gap-2">
+                    <i class="fa-solid fa-heart-pulse text-amber-400 text-sm"></i>
+                    <span id="consistency-message-text">🛡️ أعطِ الأولوية للنوم والراحة بعد العمل، وعوّض المهام الإضافية في وقت فراغك بدون ضغط.</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Mobile Day Quick Filter (Visible on small screens for easy single-day focus or full 7-day table) -->
+        <div class="flex lg:hidden items-center gap-1.5 overflow-x-auto pb-1 text-xs font-bold" id="mobile-day-filter"><button type="button" class="px-3 py-1.5 rounded-xl bg-emerald-600 text-white border border-emerald-400 whitespace-nowrap transition">كل الأسبوع (7)</button><button type="button" class="px-3 py-1.5 rounded-xl bg-cardBg text-slate-400 border border-cardBorder hover:text-white whitespace-nowrap transition">الإثنين</button><button type="button" class="px-3 py-1.5 rounded-xl bg-cardBg text-slate-400 border border-cardBorder hover:text-white whitespace-nowrap transition">الثلاثاء</button><button type="button" class="px-3 py-1.5 rounded-xl bg-cardBg text-slate-400 border border-cardBorder hover:text-white whitespace-nowrap transition">الأربعاء</button><button type="button" class="px-3 py-1.5 rounded-xl bg-cardBg text-slate-400 border border-cardBorder hover:text-white whitespace-nowrap transition">الخميس</button><button type="button" class="px-3 py-1.5 rounded-xl bg-cardBg text-slate-400 border border-cardBorder hover:text-white whitespace-nowrap transition">الجمعة</button><button type="button" class="px-3 py-1.5 rounded-xl bg-cardBg text-slate-400 border border-cardBorder hover:text-white whitespace-nowrap transition">السبت 🛑</button><button type="button" class="px-3 py-1.5 rounded-xl bg-cardBg text-slate-400 border border-cardBorder hover:text-white whitespace-nowrap transition">الأحد 📈</button></div>
+
+        <!-- 7-Day Timetable Container -->
+        <div class="bg-cardBg rounded-2xl border border-cardBorder shadow-2xl overflow-hidden">
+            <div class="p-4 border-b border-cardBorder flex flex-wrap justify-between items-center gap-2 bg-slate-900/60">
+                <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-pen-to-square text-emerald-400"></i>
+                    <span class="text-xs sm:text-sm font-black text-white">اضغط على أي خانة في الجدول لتعديل الوقت أو النشاط، أو حدد علامة الصح (✓) عند الإنجاز</span>
+                </div>
+                <div id="week-completion-badge" class="text-xs font-black bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 px-3 py-1 rounded-full">نسبة إنجاز الأسبوع: 0% (0/52)</div>
+            </div>
+
+            <div class="overflow-x-auto">
+                <table class="w-full text-right border-collapse min-w-[980px]" id="schedule-table" style="min-width: 1050px;">
+                    <thead>
+                        <tr class="bg-slate-900 text-slate-300 text-xs font-black border-b border-slate-800" id="table-head-row"><th class="py-3.5 px-3 text-center w-14 border-l border-slate-800">#</th>
+                    <th class="py-3.5 px-3 text-right border-l border-slate-800 text-slate-200">
+                        <div class="flex items-center justify-between">
+                            <span>الإثنين</span>
+                            <span class="text-[10px] font-normal opacity-70">عمل</span>
+                        </div>
+                    </th>
+                
+                    <th class="py-3.5 px-3 text-right border-l border-slate-800 text-slate-200">
+                        <div class="flex items-center justify-between">
+                            <span>الثلاثاء</span>
+                            <span class="text-[10px] font-normal opacity-70">عمل</span>
+                        </div>
+                    </th>
+                
+                    <th class="py-3.5 px-3 text-right border-l border-slate-800 text-slate-200">
+                        <div class="flex items-center justify-between">
+                            <span>الأربعاء</span>
+                            <span class="text-[10px] font-normal opacity-70">عمل</span>
+                        </div>
+                    </th>
+                
+                    <th class="py-3.5 px-3 text-right border-l border-slate-800 text-slate-200">
+                        <div class="flex items-center justify-between">
+                            <span>الخميس</span>
+                            <span class="text-[10px] font-normal opacity-70">عمل</span>
+                        </div>
+                    </th>
+                
+                    <th class="py-3.5 px-3 text-right border-l border-slate-800 text-slate-200">
+                        <div class="flex items-center justify-between">
+                            <span>الجمعة</span>
+                            <span class="text-[10px] font-normal opacity-70">عمل</span>
+                        </div>
+                    </th>
+                
+                    <th class="py-3.5 px-3 text-right border-l border-slate-800 bg-amber-500/10 text-amber-300">
+                        <div class="flex items-center justify-between">
+                            <span>السبت 🛑</span>
+                            <span class="text-[10px] font-normal opacity-70">عطلة</span>
+                        </div>
+                    </th>
+                
+                    <th class="py-3.5 px-3 text-right border-l border-slate-800 bg-amber-500/10 text-amber-300">
+                        <div class="flex items-center justify-between">
+                            <span>الأحد 📈</span>
+                            <span class="text-[10px] font-normal opacity-70">عطلة</span>
+                        </div>
+                    </th>
+                <th class="py-3.5 px-2 text-center w-12">حذف</th></tr>
+                    </thead>
+                    <tbody id="schedule-tbody" class="divide-y divide-slate-800/80 text-xs"><tr class="hover:bg-slate-900/40 transition">
+                    <td class="py-2.5 px-2 text-center font-black text-slate-500 border-l border-slate-800 bg-slate-900/40">
+                        1
+                    </td>
+                
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-rose-500/15 border-rose-500/35 text-rose-200 hover:border-rose-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(0, 'Mon')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        06:00 - 07:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(0, 'Mon')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(0, 'Mon')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    طريق العودة من العمل (1.5 ساعة)
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-rose-500/15 border-rose-500/35 text-rose-200 hover:border-rose-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(0, 'Tue')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        06:00 - 07:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(0, 'Tue')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(0, 'Tue')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    طريق العودة من العمل (1.5 ساعة)
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-rose-500/15 border-rose-500/35 text-rose-200 hover:border-rose-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(0, 'Wed')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        06:00 - 07:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(0, 'Wed')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(0, 'Wed')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    طريق العودة من العمل (1.5 ساعة)
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-rose-500/15 border-rose-500/35 text-rose-200 hover:border-rose-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(0, 'Thu')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        06:00 - 07:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(0, 'Thu')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(0, 'Thu')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    طريق العودة من العمل (1.5 ساعة)
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-rose-500/15 border-rose-500/35 text-rose-200 hover:border-rose-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(0, 'Fri')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        06:00 - 07:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(0, 'Fri')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(0, 'Fri')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    طريق العودة من العمل (1.5 ساعة)
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-rose-500/15 border-rose-500/35 text-rose-200 hover:border-rose-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(0, 'Sat')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        06:00 - 07:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(0, 'Sat')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(0, 'Sat')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    طريق العودة من آخر ليلة عمل
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-indigo-500/15 border-indigo-500/35 text-indigo-200 hover:border-indigo-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(0, 'Sun')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        09:00 - 10:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(0, 'Sun')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(0, 'Sun')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    استيقاظ مريح + فطور (عطلة)
+                                </div>
+                            </div>
+                        </td>
+                    
+                    <td class="py-2.5 px-2 text-center">
+                        <button onclick="deleteRow(0)" title="حذف هذا الصف" class="text-slate-500 hover:text-rose-400 p-1.5 rounded-lg hover:bg-rose-500/10 transition">
+                            <i class="fa-solid fa-trash-can"></i>
+                        </button>
+                    </td>
+                </tr><tr class="hover:bg-slate-900/40 transition">
+                    <td class="py-2.5 px-2 text-center font-black text-slate-500 border-l border-slate-800 bg-slate-900/40">
+                        2
+                    </td>
+                
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-indigo-500/15 border-indigo-500/35 text-indigo-200 hover:border-indigo-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(1, 'Mon')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        07:30 - 15:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(1, 'Mon')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(1, 'Mon')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    وجبة خفيفة + نوم عميق (7.5 ساعات)
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-indigo-500/15 border-indigo-500/35 text-indigo-200 hover:border-indigo-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(1, 'Tue')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        07:30 - 15:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(1, 'Tue')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(1, 'Tue')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    وجبة خفيفة + نوم عميق (7.5 ساعات)
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-indigo-500/15 border-indigo-500/35 text-indigo-200 hover:border-indigo-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(1, 'Wed')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        07:30 - 15:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(1, 'Wed')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(1, 'Wed')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    وجبة خفيفة + نوم عميق (7.5 ساعات)
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-indigo-500/15 border-indigo-500/35 text-indigo-200 hover:border-indigo-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(1, 'Thu')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        07:30 - 15:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(1, 'Thu')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(1, 'Thu')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    وجبة خفيفة + نوم عميق (7.5 ساعات)
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-indigo-500/15 border-indigo-500/35 text-indigo-200 hover:border-indigo-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(1, 'Fri')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        07:30 - 15:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(1, 'Fri')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(1, 'Fri')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    وجبة خفيفة + نوم عميق (7.5 ساعات)
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-indigo-500/15 border-indigo-500/35 text-indigo-200 hover:border-indigo-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(1, 'Sat')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        07:30 - 14:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(1, 'Sat')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(1, 'Sat')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    نوم وتعويض سهر الأسبوع
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-emerald-500/15 border-emerald-500/35 text-emerald-200 hover:border-emerald-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(1, 'Sun')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        10:30 - 12:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(1, 'Sun')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(1, 'Sun')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    التحضير الأسبوعي: دعم ومقاومة + أخبار
+                                </div>
+                            </div>
+                        </td>
+                    
+                    <td class="py-2.5 px-2 text-center">
+                        <button onclick="deleteRow(1)" title="حذف هذا الصف" class="text-slate-500 hover:text-rose-400 p-1.5 rounded-lg hover:bg-rose-500/10 transition">
+                            <i class="fa-solid fa-trash-can"></i>
+                        </button>
+                    </td>
+                </tr><tr class="hover:bg-slate-900/40 transition">
+                    <td class="py-2.5 px-2 text-center font-black text-slate-500 border-l border-slate-800 bg-slate-900/40">
+                        3
+                    </td>
+                
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-sky-500/15 border-sky-500/35 text-sky-200 hover:border-sky-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(2, 'Mon')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        15:30 - 16:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(2, 'Mon')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(2, 'Mon')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    استيقاظ + غداء + قهوة التركيز
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-sky-500/15 border-sky-500/35 text-sky-200 hover:border-sky-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(2, 'Tue')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        15:30 - 16:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(2, 'Tue')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(2, 'Tue')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    استيقاظ + غداء + قهوة التركيز
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-sky-500/15 border-sky-500/35 text-sky-200 hover:border-sky-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(2, 'Wed')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        15:30 - 16:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(2, 'Wed')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(2, 'Wed')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    استيقاظ + غداء + قهوة التركيز
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-sky-500/15 border-sky-500/35 text-sky-200 hover:border-sky-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(2, 'Thu')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        15:30 - 16:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(2, 'Thu')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(2, 'Thu')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    استيقاظ + غداء + قهوة التركيز
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-sky-500/15 border-sky-500/35 text-sky-200 hover:border-sky-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(2, 'Fri')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        15:30 - 16:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(2, 'Fri')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(2, 'Fri')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    استيقاظ + غداء + قهوة التركيز
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-emerald-500/15 border-emerald-500/35 text-emerald-200 hover:border-emerald-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(2, 'Sat')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        15:00 - 17:00
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(2, 'Sat')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(2, 'Sat')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    مراجعة صفقات الأسبوع وتدوين الأخطاء
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-indigo-500/15 border-indigo-500/35 text-indigo-200 hover:border-indigo-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(2, 'Sun')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        12:30 - 16:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(2, 'Sun')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(2, 'Sun')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    يوم راحة من العمل + وقت حر
+                                </div>
+                            </div>
+                        </td>
+                    
+                    <td class="py-2.5 px-2 text-center">
+                        <button onclick="deleteRow(2)" title="حذف هذا الصف" class="text-slate-500 hover:text-rose-400 p-1.5 rounded-lg hover:bg-rose-500/10 transition">
+                            <i class="fa-solid fa-trash-can"></i>
+                        </button>
+                    </td>
+                </tr><tr class="hover:bg-slate-900/40 transition">
+                    <td class="py-2.5 px-2 text-center font-black text-slate-500 border-l border-slate-800 bg-slate-900/40">
+                        4
+                    </td>
+                
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-emerald-500/15 border-emerald-500/35 text-emerald-200 hover:border-emerald-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(3, 'Mon')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        16:30 - 19:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(3, 'Mon')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(3, 'Mon')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    التداول النشط (جلسة نيويورك) + تدوين
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-emerald-500/15 border-emerald-500/35 text-emerald-200 hover:border-emerald-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(3, 'Tue')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        16:30 - 19:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(3, 'Tue')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(3, 'Tue')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    التداول النشط (جلسة نيويورك) + تدوين
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-emerald-500/15 border-emerald-500/35 text-emerald-200 hover:border-emerald-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(3, 'Wed')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        16:30 - 19:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(3, 'Wed')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(3, 'Wed')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    التداول النشط (جلسة نيويورك) + تدوين
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-emerald-500/15 border-emerald-500/35 text-emerald-200 hover:border-emerald-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(3, 'Thu')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        16:30 - 19:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(3, 'Thu')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(3, 'Thu')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    التداول النشط (جلسة نيويورك) + تدوين
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-emerald-500/15 border-emerald-500/35 text-emerald-200 hover:border-emerald-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(3, 'Fri')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        16:30 - 19:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(3, 'Fri')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(3, 'Fri')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    التداول النشط + إغلاق صفقات الأسبوع
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-sky-500/15 border-sky-500/35 text-sky-200 hover:border-sky-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(3, 'Sat')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        17:00 - 17:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(3, 'Sat')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(3, 'Sat')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    تعلم الإنجليزية 30 دقيقة 🇬🇧
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-sky-500/15 border-sky-500/35 text-sky-200 hover:border-sky-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(3, 'Sun')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        16:30 - 17:00
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(3, 'Sun')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(3, 'Sun')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    تعلم الإنجليزية 30 دقيقة 🇬🇧
+                                </div>
+                            </div>
+                        </td>
+                    
+                    <td class="py-2.5 px-2 text-center">
+                        <button onclick="deleteRow(3)" title="حذف هذا الصف" class="text-slate-500 hover:text-rose-400 p-1.5 rounded-lg hover:bg-rose-500/10 transition">
+                            <i class="fa-solid fa-trash-can"></i>
+                        </button>
+                    </td>
+                </tr><tr class="hover:bg-slate-900/40 transition">
+                    <td class="py-2.5 px-2 text-center font-black text-slate-500 border-l border-slate-800 bg-slate-900/40">
+                        5
+                    </td>
+                
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-sky-500/15 border-sky-500/35 text-sky-200 hover:border-sky-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(4, 'Mon')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        19:30 - 20:00
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(4, 'Mon')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(4, 'Mon')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    تعلم الإنجليزية 30 دقيقة 🇬🇧
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-sky-500/15 border-sky-500/35 text-sky-200 hover:border-sky-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(4, 'Tue')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        19:30 - 20:00
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(4, 'Tue')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(4, 'Tue')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    تعلم الإنجليزية 30 دقيقة 🇬🇧
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-sky-500/15 border-sky-500/35 text-sky-200 hover:border-sky-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(4, 'Wed')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        19:30 - 20:00
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(4, 'Wed')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(4, 'Wed')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    تعلم الإنجليزية 30 دقيقة 🇬🇧
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-sky-500/15 border-sky-500/35 text-sky-200 hover:border-sky-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(4, 'Thu')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        19:30 - 20:00
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(4, 'Thu')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(4, 'Thu')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    تعلم الإنجليزية 30 دقيقة 🇬🇧
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-sky-500/15 border-sky-500/35 text-sky-200 hover:border-sky-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(4, 'Fri')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        19:30 - 20:00
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(4, 'Fri')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(4, 'Fri')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    تعلم الإنجليزية 30 دقيقة 🇬🇧
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-indigo-500/15 border-indigo-500/35 text-indigo-200 hover:border-indigo-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(4, 'Sat')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        17:30 - 23:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(4, 'Sat')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(4, 'Sat')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    يوم راحة من العمل + استرخاء
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-emerald-500/15 border-emerald-500/35 text-emerald-200 hover:border-emerald-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(4, 'Sun')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        17:00 - 21:00
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(4, 'Sun')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(4, 'Sun')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    تجهيز خطة التداول لأسبوع الصباح القادم
+                                </div>
+                            </div>
+                        </td>
+                    
+                    <td class="py-2.5 px-2 text-center">
+                        <button onclick="deleteRow(4)" title="حذف هذا الصف" class="text-slate-500 hover:text-rose-400 p-1.5 rounded-lg hover:bg-rose-500/10 transition">
+                            <i class="fa-solid fa-trash-can"></i>
+                        </button>
+                    </td>
+                </tr><tr class="hover:bg-slate-900/40 transition">
+                    <td class="py-2.5 px-2 text-center font-black text-slate-500 border-l border-slate-800 bg-slate-900/40">
+                        6
+                    </td>
+                
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-sky-500/15 border-sky-500/35 text-sky-200 hover:border-sky-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(5, 'Mon')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        20:00 - 20:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(5, 'Mon')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(5, 'Mon')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    عشاء والاستعداد للانطلاق
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-sky-500/15 border-sky-500/35 text-sky-200 hover:border-sky-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(5, 'Tue')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        20:00 - 20:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(5, 'Tue')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(5, 'Tue')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    عشاء والاستعداد للانطلاق
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-sky-500/15 border-sky-500/35 text-sky-200 hover:border-sky-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(5, 'Wed')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        20:00 - 20:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(5, 'Wed')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(5, 'Wed')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    عشاء والاستعداد للانطلاق
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-sky-500/15 border-sky-500/35 text-sky-200 hover:border-sky-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(5, 'Thu')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        20:00 - 20:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(5, 'Thu')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(5, 'Thu')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    عشاء والاستعداد للانطلاق
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-sky-500/15 border-sky-500/35 text-sky-200 hover:border-sky-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(5, 'Fri')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        20:00 - 20:30
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(5, 'Fri')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(5, 'Fri')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    عشاء والاستعداد للانطلاق
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-indigo-500/15 border-indigo-500/35 text-indigo-200 hover:border-indigo-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(5, 'Sat')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        23:30 - 09:00
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(5, 'Sat')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(5, 'Sat')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    نوم ليلي مريح
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-indigo-500/15 border-indigo-500/35 text-indigo-200 hover:border-indigo-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(5, 'Sun')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        21:00 - 04:00
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(5, 'Sun')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(5, 'Sun')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    نوم مبكر استعداداً لأسبوع الصباح
+                                </div>
+                            </div>
+                        </td>
+                    
+                    <td class="py-2.5 px-2 text-center">
+                        <button onclick="deleteRow(5)" title="حذف هذا الصف" class="text-slate-500 hover:text-rose-400 p-1.5 rounded-lg hover:bg-rose-500/10 transition">
+                            <i class="fa-solid fa-trash-can"></i>
+                        </button>
+                    </td>
+                </tr><tr class="hover:bg-slate-900/40 transition">
+                    <td class="py-2.5 px-2 text-center font-black text-slate-500 border-l border-slate-800 bg-slate-900/40">
+                        7
+                    </td>
+                
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-rose-500/15 border-rose-500/35 text-rose-200 hover:border-rose-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(6, 'Mon')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        20:30 - 22:00
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(6, 'Mon')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(6, 'Mon')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    الطريق إلى العمل (1.5 ساعة)
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-rose-500/15 border-rose-500/35 text-rose-200 hover:border-rose-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(6, 'Tue')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        20:30 - 22:00
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(6, 'Tue')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(6, 'Tue')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    الطريق إلى العمل (1.5 ساعة)
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-rose-500/15 border-rose-500/35 text-rose-200 hover:border-rose-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(6, 'Wed')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        20:30 - 22:00
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(6, 'Wed')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(6, 'Wed')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    الطريق إلى العمل (1.5 ساعة)
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-rose-500/15 border-rose-500/35 text-rose-200 hover:border-rose-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(6, 'Thu')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        20:30 - 22:00
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(6, 'Thu')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(6, 'Thu')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    الطريق إلى العمل (1.5 ساعة)
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-rose-500/15 border-rose-500/35 text-rose-200 hover:border-rose-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(6, 'Fri')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        20:30 - 22:00
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(6, 'Fri')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(6, 'Fri')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    الطريق إلى العمل (1.5 ساعة)
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-slate-900/30 border-slate-800/60 text-slate-600 hover:border-slate-700 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(6, 'Sat')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        ---
+                                    </span>
+                                    
+                                </div>
+                                <div onclick="openEditModal(6, 'Sat')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    نهاية اليوم
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-slate-900/30 border-slate-800/60 text-slate-600 hover:border-slate-700 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(6, 'Sun')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        ---
+                                    </span>
+                                    
+                                </div>
+                                <div onclick="openEditModal(6, 'Sun')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    نهاية اليوم
+                                </div>
+                            </div>
+                        </td>
+                    
+                    <td class="py-2.5 px-2 text-center">
+                        <button onclick="deleteRow(6)" title="حذف هذا الصف" class="text-slate-500 hover:text-rose-400 p-1.5 rounded-lg hover:bg-rose-500/10 transition">
+                            <i class="fa-solid fa-trash-can"></i>
+                        </button>
+                    </td>
+                </tr><tr class="hover:bg-slate-900/40 transition">
+                    <td class="py-2.5 px-2 text-center font-black text-slate-500 border-l border-slate-800 bg-slate-900/40">
+                        8
+                    </td>
+                
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-rose-500/15 border-rose-500/35 text-rose-200 hover:border-rose-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(7, 'Mon')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        22:00 - 06:00
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(7, 'Mon')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(7, 'Mon')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    ساعات العمل (Shift الليل)
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-rose-500/15 border-rose-500/35 text-rose-200 hover:border-rose-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(7, 'Tue')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        22:00 - 06:00
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(7, 'Tue')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(7, 'Tue')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    ساعات العمل (Shift الليل)
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-rose-500/15 border-rose-500/35 text-rose-200 hover:border-rose-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(7, 'Wed')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        22:00 - 06:00
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(7, 'Wed')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(7, 'Wed')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    ساعات العمل (Shift الليل)
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-rose-500/15 border-rose-500/35 text-rose-200 hover:border-rose-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(7, 'Thu')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        22:00 - 06:00
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(7, 'Thu')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(7, 'Thu')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    ساعات العمل (Shift الليل)
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-rose-500/15 border-rose-500/35 text-rose-200 hover:border-rose-400 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(7, 'Fri')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        22:00 - 06:00
+                                    </span>
+                                    
+                                        <input type="checkbox" onchange="toggleCellDone(7, 'Fri')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    
+                                </div>
+                                <div onclick="openEditModal(7, 'Fri')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    ساعات العمل (Shift الليل)
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-slate-900/30 border-slate-800/60 text-slate-600 hover:border-slate-700 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(7, 'Sat')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        ---
+                                    </span>
+                                    
+                                </div>
+                                <div onclick="openEditModal(7, 'Sat')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    ---
+                                </div>
+                            </div>
+                        </td>
+                    
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group bg-slate-900/30 border-slate-800/60 text-slate-600 hover:border-slate-700 ">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(7, 'Sun')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        ---
+                                    </span>
+                                    
+                                </div>
+                                <div onclick="openEditModal(7, 'Sun')" class="text-xs font-bold leading-snug cursor-pointer ">
+                                    ---
+                                </div>
+                            </div>
+                        </td>
+                    
+                    <td class="py-2.5 px-2 text-center">
+                        <button onclick="deleteRow(7)" title="حذف هذا الصف" class="text-slate-500 hover:text-rose-400 p-1.5 rounded-lg hover:bg-rose-500/10 transition">
+                            <i class="fa-solid fa-trash-can"></i>
+                        </button>
+                    </td>
+                </tr></tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Edit Cell Modal -->
+    <div id="edit-cell-modal" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4 hidden">
+        <div class="bg-cardBg border border-slate-700 rounded-2xl max-w-md w-full p-6 shadow-2xl space-y-4">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+                <h3 class="text-base sm:text-lg font-black text-white flex items-center gap-2">
+                    <i class="fa-solid fa-pen text-emerald-400"></i>
+                    <span id="edit-modal-title">تعديل فترة يوم الأحد 📈</span>
+                </h3>
+                <button onclick="closeEditModal()" class="text-slate-400 hover:text-white text-sm">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div class="space-y-3">
+                <div>
+                    <label class="block text-xs font-bold text-slate-300 mb-1">التوقيت (من - إلى):</label>
+                    <input type="text" id="edit-time-input" placeholder="مثال: 16:00 - 19:00" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-3 py-2.5 text-sm font-bold text-white focus:outline-none focus:border-emerald-400" dir="ltr">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-300 mb-1">النشاط / المهمة:</label>
+                    <input type="text" id="edit-activity-input" placeholder="اكتب اسم النشاط..." class="w-full bg-slate-900 border border-slate-700 rounded-xl px-3 py-2.5 text-sm font-bold text-white focus:outline-none focus:border-emerald-400">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-300 mb-1">التصنيف (اللون):</label>
+                    <select id="edit-category-input" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-3 py-2.5 text-sm font-bold text-white focus:outline-none focus:border-emerald-400">
+                        <option value="work">🔴 العمل والطريق (Work / Commute)</option>
+                        <option value="sleep">🟣 النوم والراحة (Sleep / Rest)</option>
+                        <option value="trading">🟢 التداول والتحليل (Trading &amp; Review)</option>
+                        <option value="personal">🔵 الإنجليزية وتطوير الذات (English / Personal)</option>
+                    </select>
+                </div>
+
+                <div class="pt-1">
+                    <label class="inline-flex items-center gap-2 cursor-pointer text-xs font-bold text-slate-300">
+                        <input type="checkbox" id="edit-apply-weekdays" class="rounded bg-slate-900 border-slate-700 text-emerald-500 w-4 h-4">
+                        <span>تطبيق هذا التعديل على جميع أيام العمل (من الإثنين إلى الجمعة)</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="flex items-center justify-end gap-2.5 pt-2 border-t border-slate-800">
+                <button onclick="closeEditModal()" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-bold transition">
+                    إلغاء
+                </button>
+                <button onclick="saveCellEdit()" class="px-5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-black transition shadow-lg shadow-emerald-900/30">
+                    حفظ التعديل
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Add New Row Modal -->
+    <div id="add-row-modal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-cardBg border border-slate-700 rounded-2xl max-w-md w-full p-6 shadow-2xl space-y-4">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+                <h3 class="text-base sm:text-lg font-black text-white flex items-center gap-2">
+                    <i class="fa-solid fa-plus-circle text-emerald-400"></i>
+                    إضافة فترة جديدة للجدول الحالي
+                </h3>
+                <button onclick="closeAddRowModal()" class="text-slate-400 hover:text-white text-sm">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div class="space-y-3">
+                <div>
+                    <label class="block text-xs font-bold text-slate-300 mb-1">التوقيت الافتراضي للصف:</label>
+                    <input type="text" id="new-row-time" placeholder="مثال: 19:30 - 20:30" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-3 py-2.5 text-sm font-bold text-white focus:outline-none focus:border-emerald-400" dir="ltr">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-slate-300 mb-1">النشاط الافتراضي:</label>
+                    <input type="text" id="new-row-activity" placeholder="مثال: رياضة / قراءة / مراجعة..." class="w-full bg-slate-900 border border-slate-700 rounded-xl px-3 py-2.5 text-sm font-bold text-white focus:outline-none focus:border-emerald-400">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-slate-300 mb-1">التصنيف:</label>
+                    <select id="new-row-category" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-3 py-2.5 text-sm font-bold text-white focus:outline-none focus:border-emerald-400">
+                        <option value="personal">🔵 الإنجليزية وتطوير الذات</option>
+                        <option value="trading">🟢 التداول والتحليل</option>
+                        <option value="sleep">🟣 النوم والراحة</option>
+                        <option value="work">🔴 العمل والطريق</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="flex items-center justify-end gap-2.5 pt-2 border-t border-slate-800">
+                <button onclick="closeAddRowModal()" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-bold transition">
+                    إلغاء
+                </button>
+                <button onclick="confirmAddRow()" class="px-5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-black transition">
+                    إضافة الصف
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Reset Confirmation Modal -->
+    <div id="reset-modal" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4 hidden">
+        <div class="bg-cardBg border border-slate-700 rounded-2xl max-w-md w-full p-6 shadow-2xl space-y-4">
+            <div class="flex items-center gap-3 text-rose-400">
+                <i class="fa-solid fa-triangle-exclamation text-2xl"></i>
+                <h3 class="text-base sm:text-lg font-black text-white">استعادة الجدول الافتراضي</h3>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                هل تريد إرجاع جدول هذا الأسبوع إلى التوقيت والأنشطة الافتراضية وتصفير علامات الإنجاز؟
+            </p>
+            <div class="flex items-center justify-end gap-2.5 pt-2">
+                <button onclick="closeResetModal()" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-bold transition">
+                    إلغاء
+                </button>
+                <button onclick="confirmResetCurrentShift()" class="px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-500 text-white text-xs font-black transition">
+                    نعم، استعادة الافتراضي
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast-box" class="fixed bottom-5 left-5 z-50 bg-slate-900 border border-emerald-500/50 text-emerald-300 px-4 py-3 rounded-xl shadow-2xl text-xs sm:text-sm font-bold flex items-center gap-2.5 hidden">
+        <i class="fa-solid fa-circle-check text-emerald-400 text-base"></i>
+        <span id="toast-message">تمت استعادة الجدول الافتراضي لهذا الأسبوع</span>
+    </div>
+
+    <script>
+        const STORAGE_KEY = 'SHIFT_WEEKLY_SCHEDULES_V1';
+        const DAYS = [
+            { key: 'Mon', label: 'الإثنين', isWeekend: false },
+            { key: 'Tue', label: 'الثلاثاء', isWeekend: false },
+            { key: 'Wed', label: 'الأربعاء', isWeekend: false },
+            { key: 'Thu', label: 'الخميس', isWeekend: false },
+            { key: 'Fri', label: 'الجمعة', isWeekend: false },
+            { key: 'Sat', label: 'السبت 🛑', isWeekend: true },
+            { key: 'Sun', label: 'الأحد 📈', isWeekend: true }
+        ];
+
+        const SHIFT_INFO = {
+            morning: {
+                title: '☀️ أسبوع الصباح (العمل: 06:00 - 14:00 | الطريق: 04:30 و 14:00)',
+                desc: 'أفضل وقت للتداول في هذا الأسبوع هو فترة تقاطع لندن ونيويورك (16:00 - 19:30) بعد العودة والراحة، ثم تعلم الإنجليزية 30 دقيقة والنوم باكراً.'
+            },
+            afternoon: {
+                title: '🌤️ أسبوع العشية (العمل: 14:00 - 22:00 | الطريق: 12:30 و 22:00)',
+                desc: 'أفضل وقت للتداول في هذا الأسبوع هو الفترة الصباحية وجلسة لندن (09:00 - 11:30) بذهن صافي قبل الذهاب للعمل.'
+            },
+            night: {
+                title: '🌙 أسبوع الليل (العمل: 22:00 - 06:00 | الطريق: 20:30 و 06:00)',
+                desc: 'الأولوية للنوم العميق فور العودة صباحاً (08:00 - 15:30)، ثم التداول في جلسة نيويورك العصرية (16:30 - 19:30) والإنجليزية قبل الانطلاق للعمل.'
+            }
+        };
+
+        function createCell(time, activity, category) {
+            return { time, activity, category, done: false };
+        }
+
+        function buildDefaultShiftRows(shiftType) {
+            if (shiftType === 'morning') {
+                return [
+                    {
+                        id: 'm1',
+                        Mon: createCell('04:00 - 04:30', 'الاستيقاظ والاستعداد للعمل', 'personal'),
+                        Tue: createCell('04:00 - 04:30', 'الاستيقاظ والاستعداد للعمل', 'personal'),
+                        Wed: createCell('04:00 - 04:30', 'الاستيقاظ والاستعداد للعمل', 'personal'),
+                        Thu: createCell('04:00 - 04:30', 'الاستيقاظ والاستعداد للعمل', 'personal'),
+                        Fri: createCell('04:00 - 04:30', 'الاستيقاظ والاستعداد للعمل', 'personal'),
+                        Sat: createCell('08:30 - 09:30', 'استيقاظ مريح + فطور (عطلة)', 'sleep'),
+                        Sun: createCell('08:30 - 09:30', 'استيقاظ مريح + فطور (عطلة)', 'sleep')
+                    },
+                    {
+                        id: 'm2',
+                        Mon: createCell('04:30 - 06:00', 'الطريق إلى العمل (1.5 ساعة)', 'work'),
+                        Tue: createCell('04:30 - 06:00', 'الطريق إلى العمل (1.5 ساعة)', 'work'),
+                        Wed: createCell('04:30 - 06:00', 'الطريق إلى العمل (1.5 ساعة)', 'work'),
+                        Thu: createCell('04:30 - 06:00', 'الطريق إلى العمل (1.5 ساعة)', 'work'),
+                        Fri: createCell('04:30 - 06:00', 'الطريق إلى العمل (1.5 ساعة)', 'work'),
+                        Sat: createCell('10:00 - 12:00', 'مراجعة صفقات الأسبوع وتدوين الأخطاء', 'trading'),
+                        Sun: createCell('10:00 - 12:00', 'التحضير الأسبوعي: دعم ومقاومة + أخبار', 'trading')
+                    },
+                    {
+                        id: 'm3',
+                        Mon: createCell('06:00 - 14:00', 'ساعات العمل (Shift الصباح)', 'work'),
+                        Tue: createCell('06:00 - 14:00', 'ساعات العمل (Shift الصباح)', 'work'),
+                        Wed: createCell('06:00 - 14:00', 'ساعات العمل (Shift الصباح)', 'work'),
+                        Thu: createCell('06:00 - 14:00', 'ساعات العمل (Shift الصباح)', 'work'),
+                        Fri: createCell('06:00 - 14:00', 'ساعات العمل (Shift الصباح)', 'work'),
+                        Sat: createCell('12:00 - 16:00', 'يوم راحة من العمل + غداء واسترخاء', 'sleep'),
+                        Sun: createCell('12:00 - 16:00', 'يوم راحة من العمل + وقت عائلي / ترفيه', 'sleep')
+                    },
+                    {
+                        id: 'm4',
+                        Mon: createCell('14:00 - 15:30', 'طريق العودة للمنزل (1.5 ساعة)', 'work'),
+                        Tue: createCell('14:00 - 15:30', 'طريق العودة للمنزل (1.5 ساعة)', 'work'),
+                        Wed: createCell('14:00 - 15:30', 'طريق العودة للمنزل (1.5 ساعة)', 'work'),
+                        Thu: createCell('14:00 - 15:30', 'طريق العودة للمنزل (1.5 ساعة)', 'work'),
+                        Fri: createCell('14:00 - 15:30', 'طريق العودة للمنزل (1.5 ساعة)', 'work'),
+                        Sat: createCell('16:00 - 16:30', 'تعلم الإنجليزية 30 دقيقة 🇬🇧', 'personal'),
+                        Sun: createCell('16:00 - 16:30', 'تعلم الإنجليزية 30 دقيقة 🇬🇧', 'personal')
+                    },
+                    {
+                        id: 'm5',
+                        Mon: createCell('15:30 - 16:30', 'غداء + قيلولة قصيرة لتجديد التركيز', 'sleep'),
+                        Tue: createCell('15:30 - 16:30', 'غداء + قيلولة قصيرة لتجديد التركيز', 'sleep'),
+                        Wed: createCell('15:30 - 16:30', 'غداء + قيلولة قصيرة لتجديد التركيز', 'sleep'),
+                        Thu: createCell('15:30 - 16:30', 'غداء + قيلولة قصيرة لتجديد التركيز', 'sleep'),
+                        Fri: createCell('15:30 - 16:30', 'غداء + قيلولة قصيرة لتجديد التركيز', 'sleep'),
+                        Sat: createCell('16:30 - 21:30', 'إراحة الذهن بعيداً عن الشارتات', 'sleep'),
+                        Sun: createCell('16:30 - 21:00', 'تجهيز خطة التداول لأسبوع العشية القادم', 'trading')
+                    },
+                    {
+                        id: 'm6',
+                        Mon: createCell('16:30 - 19:30', 'التداول النشط (جلسة نيويورك) + تدوين', 'trading'),
+                        Tue: createCell('16:30 - 19:30', 'التداول النشط (جلسة نيويورك) + تدوين', 'trading'),
+                        Wed: createCell('16:30 - 19:30', 'التداول النشط (جلسة نيويورك) + تدوين', 'trading'),
+                        Thu: createCell('16:30 - 19:30', 'التداول النشط (جلسة نيويورك) + تدوين', 'trading'),
+                        Fri: createCell('16:30 - 19:30', 'التداول النشط + إغلاق صفقات الأسبوع', 'trading'),
+                        Sat: createCell('21:30 - 23:00', 'عشاء واسترخاء حر', 'personal'),
+                        Sun: createCell('21:00 - 23:30', 'استرخاء وتهيئة للنوم', 'sleep')
+                    },
+                    {
+                        id: 'm7',
+                        Mon: createCell('19:30 - 20:00', 'تعلم الإنجليزية 30 دقيقة 🇬🇧', 'personal'),
+                        Tue: createCell('19:30 - 20:00', 'تعلم الإنجليزية 30 دقيقة 🇬🇧', 'personal'),
+                        Wed: createCell('19:30 - 20:00', 'تعلم الإنجليزية 30 دقيقة 🇬🇧', 'personal'),
+                        Thu: createCell('19:30 - 20:00', 'تعلم الإنجليزية 30 دقيقة 🇬🇧', 'personal'),
+                        Fri: createCell('19:30 - 20:00', 'تعلم الإنجليزية 30 دقيقة 🇬🇧', 'personal'),
+                        Sat: createCell('23:00 - 08:30', 'نوم عميق وتعويض الراحة', 'sleep'),
+                        Sun: createCell('23:30 - 08:00', 'نوم مريح (بداية أسبوع العشية غداً)', 'sleep')
+                    },
+                    {
+                        id: 'm8',
+                        Mon: createCell('20:00 - 04:00', 'عشاء خفيف + نوم عميق (7.5 ساعات)', 'sleep'),
+                        Tue: createCell('20:00 - 04:00', 'عشاء خفيف + نوم عميق (7.5 ساعات)', 'sleep'),
+                        Wed: createCell('20:00 - 04:00', 'عشاء خفيف + نوم عميق (7.5 ساعات)', 'sleep'),
+                        Thu: createCell('20:00 - 04:00', 'عشاء خفيف + نوم عميق (7.5 ساعات)', 'sleep'),
+                        Fri: createCell('20:00 - 04:00', 'عشاء خفيف + نوم عميق (7.5 ساعات)', 'sleep'),
+                        Sat: createCell('---', 'نهاية اليوم', 'sleep'),
+                        Sun: createCell('---', 'نهاية اليوم', 'sleep')
+                    }
+                ];
+            } else if (shiftType === 'afternoon') {
+                return [
+                    {
+                        id: 'a1',
+                        Mon: createCell('00:30 - 08:00', 'نوم عميق (7.5 ساعات)', 'sleep'),
+                        Tue: createCell('00:30 - 08:00', 'نوم عميق (7.5 ساعات)', 'sleep'),
+                        Wed: createCell('00:30 - 08:00', 'نوم عميق (7.5 ساعات)', 'sleep'),
+                        Thu: createCell('00:30 - 08:00', 'نوم عميق (7.5 ساعات)', 'sleep'),
+                        Fri: createCell('00:30 - 08:00', 'نوم عميق (7.5 ساعات)', 'sleep'),
+                        Sat: createCell('00:30 - 09:00', 'نوم مريح وتعويض الأسبوع (عطلة)', 'sleep'),
+                        Sun: createCell('00:30 - 09:00', 'نوم مريح (عطلة)', 'sleep')
+                    },
+                    {
+                        id: 'a2',
+                        Mon: createCell('08:00 - 09:00', 'استيقاظ + فطور + قهوة الصباح', 'personal'),
+                        Tue: createCell('08:00 - 09:00', 'استيقاظ + فطور + قهوة الصباح', 'personal'),
+                        Wed: createCell('08:00 - 09:00', 'استيقاظ + فطور + قهوة الصباح', 'personal'),
+                        Thu: createCell('08:00 - 09:00', 'استيقاظ + فطور + قهوة الصباح', 'personal'),
+                        Fri: createCell('08:00 - 09:00', 'استيقاظ + فطور + قهوة الصباح', 'personal'),
+                        Sat: createCell('10:00 - 12:00', 'مراجعة صفقات الأسبوع وتدوين الدروس', 'trading'),
+                        Sun: createCell('10:00 - 12:00', 'تحليل السوق وتحديد المستويات الأسبوعية', 'trading')
+                    },
+                    {
+                        id: 'a3',
+                        Mon: createCell('09:00 - 11:30', 'التداول النشط (جلسة لندن) + تدوين', 'trading'),
+                        Tue: createCell('09:00 - 11:30', 'التداول النشط (جلسة لندن) + تدوين', 'trading'),
+                        Wed: createCell('09:00 - 11:30', 'التداول النشط (جلسة لندن) + تدوين', 'trading'),
+                        Thu: createCell('09:00 - 11:30', 'التداول النشط (جلسة لندن) + تدوين', 'trading'),
+                        Fri: createCell('09:00 - 11:30', 'التداول النشط (جلسة لندن) + تدوين', 'trading'),
+                        Sat: createCell('12:00 - 16:00', 'يوم راحة من العمل + وقت حر', 'sleep'),
+                        Sun: createCell('12:00 - 16:00', 'يوم راحة من العمل + استرخاء', 'sleep')
+                    },
+                    {
+                        id: 'a4',
+                        Mon: createCell('11:30 - 12:00', 'تعلم الإنجليزية 30 دقيقة 🇬🇧', 'personal'),
+                        Tue: createCell('11:30 - 12:00', 'تعلم الإنجليزية 30 دقيقة 🇬🇧', 'personal'),
+                        Wed: createCell('11:30 - 12:00', 'تعلم الإنجليزية 30 دقيقة 🇬🇧', 'personal'),
+                        Thu: createCell('11:30 - 12:00', 'تعلم الإنجليزية 30 دقيقة 🇬🇧', 'personal'),
+                        Fri: createCell('11:30 - 12:00', 'تعلم الإنجليزية 30 دقيقة 🇬🇧', 'personal'),
+                        Sat: createCell('16:00 - 16:30', 'تعلم الإنجليزية 30 دقيقة 🇬🇧', 'personal'),
+                        Sun: createCell('16:00 - 16:30', 'تعلم الإنجليزية 30 دقيقة 🇬🇧', 'personal')
+                    },
+                    {
+                        id: 'a5',
+                        Mon: createCell('12:00 - 12:30', 'غداء مبكر والاستعداد للانطلاق', 'personal'),
+                        Tue: createCell('12:00 - 12:30', 'غداء مبكر والاستعداد للانطلاق', 'personal'),
+                        Wed: createCell('12:00 - 12:30', 'غداء مبكر والاستعداد للانطلاق', 'personal'),
+                        Thu: createCell('12:00 - 12:30', 'غداء مبكر والاستعداد للانطلاق', 'personal'),
+                        Fri: createCell('12:00 - 12:30', 'غداء مبكر والاستعداد للانطلاق', 'personal'),
+                        Sat: createCell('16:30 - 22:00', 'إراحة الذهن والابتعاد عن الشارت', 'sleep'),
+                        Sun: createCell('16:30 - 22:00', 'تجهيز خطة التداول لأسبوع الليل القادم', 'trading')
+                    },
+                    {
+                        id: 'a6',
+                        Mon: createCell('12:30 - 14:00', 'الطريق إلى العمل (1.5 ساعة)', 'work'),
+                        Tue: createCell('12:30 - 14:00', 'الطريق إلى العمل (1.5 ساعة)', 'work'),
+                        Wed: createCell('12:30 - 14:00', 'الطريق إلى العمل (1.5 ساعة)', 'work'),
+                        Thu: createCell('12:30 - 14:00', 'الطريق إلى العمل (1.5 ساعة)', 'work'),
+                        Fri: createCell('12:30 - 14:00', 'الطريق إلى العمل (1.5 ساعة)', 'work'),
+                        Sat: createCell('22:00 - 00:30', 'عشاء واسترخاء', 'sleep'),
+                        Sun: createCell('22:00 - 00:30', 'عشاء واسترخاء', 'sleep')
+                    },
+                    {
+                        id: 'a7',
+                        Mon: createCell('14:00 - 22:00', 'ساعات العمل (Shift العشية)', 'work'),
+                        Tue: createCell('14:00 - 22:00', 'ساعات العمل (Shift العشية)', 'work'),
+                        Wed: createCell('14:00 - 22:00', 'ساعات العمل (Shift العشية)', 'work'),
+                        Thu: createCell('14:00 - 22:00', 'ساعات العمل (Shift العشية)', 'work'),
+                        Fri: createCell('14:00 - 22:00', 'ساعات العمل (Shift العشية)', 'work'),
+                        Sat: createCell('---', 'نهاية اليوم', 'sleep'),
+                        Sun: createCell('---', 'نهاية اليوم', 'sleep')
+                    },
+                    {
+                        id: 'a8',
+                        Mon: createCell('22:00 - 23:30', 'طريق العودة للمنزل (1.5 ساعة)', 'work'),
+                        Tue: createCell('22:00 - 23:30', 'طريق العودة للمنزل (1.5 ساعة)', 'work'),
+                        Wed: createCell('22:00 - 23:30', 'طريق العودة للمنزل (1.5 ساعة)', 'work'),
+                        Thu: createCell('22:00 - 23:30', 'طريق العودة للمنزل (1.5 ساعة)', 'work'),
+                        Fri: createCell('22:00 - 23:30', 'طريق العودة للمنزل (1.5 ساعة)', 'work'),
+                        Sat: createCell('---', '---', 'sleep'),
+                        Sun: createCell('---', '---', 'sleep')
+                    }
+                ];
+            } else {
+                // Night shift (22:00 - 06:00)
+                return [
+                    {
+                        id: 'n1',
+                        Mon: createCell('06:00 - 07:30', 'طريق العودة من العمل (1.5 ساعة)', 'work'),
+                        Tue: createCell('06:00 - 07:30', 'طريق العودة من العمل (1.5 ساعة)', 'work'),
+                        Wed: createCell('06:00 - 07:30', 'طريق العودة من العمل (1.5 ساعة)', 'work'),
+                        Thu: createCell('06:00 - 07:30', 'طريق العودة من العمل (1.5 ساعة)', 'work'),
+                        Fri: createCell('06:00 - 07:30', 'طريق العودة من العمل (1.5 ساعة)', 'work'),
+                        Sat: createCell('06:00 - 07:30', 'طريق العودة من آخر ليلة عمل', 'work'),
+                        Sun: createCell('09:00 - 10:30', 'استيقاظ مريح + فطور (عطلة)', 'sleep')
+                    },
+                    {
+                        id: 'n2',
+                        Mon: createCell('07:30 - 15:30', 'وجبة خفيفة + نوم عميق (7.5 ساعات)', 'sleep'),
+                        Tue: createCell('07:30 - 15:30', 'وجبة خفيفة + نوم عميق (7.5 ساعات)', 'sleep'),
+                        Wed: createCell('07:30 - 15:30', 'وجبة خفيفة + نوم عميق (7.5 ساعات)', 'sleep'),
+                        Thu: createCell('07:30 - 15:30', 'وجبة خفيفة + نوم عميق (7.5 ساعات)', 'sleep'),
+                        Fri: createCell('07:30 - 15:30', 'وجبة خفيفة + نوم عميق (7.5 ساعات)', 'sleep'),
+                        Sat: createCell('07:30 - 14:30', 'نوم وتعويض سهر الأسبوع', 'sleep'),
+                        Sun: createCell('10:30 - 12:30', 'التحضير الأسبوعي: دعم ومقاومة + أخبار', 'trading')
+                    },
+                    {
+                        id: 'n3',
+                        Mon: createCell('15:30 - 16:30', 'استيقاظ + غداء + قهوة التركيز', 'personal'),
+                        Tue: createCell('15:30 - 16:30', 'استيقاظ + غداء + قهوة التركيز', 'personal'),
+                        Wed: createCell('15:30 - 16:30', 'استيقاظ + غداء + قهوة التركيز', 'personal'),
+                        Thu: createCell('15:30 - 16:30', 'استيقاظ + غداء + قهوة التركيز', 'personal'),
+                        Fri: createCell('15:30 - 16:30', 'استيقاظ + غداء + قهوة التركيز', 'personal'),
+                        Sat: createCell('15:00 - 17:00', 'مراجعة صفقات الأسبوع وتدوين الأخطاء', 'trading'),
+                        Sun: createCell('12:30 - 16:30', 'يوم راحة من العمل + وقت حر', 'sleep')
+                    },
+                    {
+                        id: 'n4',
+                        Mon: createCell('16:30 - 19:30', 'التداول النشط (جلسة نيويورك) + تدوين', 'trading'),
+                        Tue: createCell('16:30 - 19:30', 'التداول النشط (جلسة نيويورك) + تدوين', 'trading'),
+                        Wed: createCell('16:30 - 19:30', 'التداول النشط (جلسة نيويورك) + تدوين', 'trading'),
+                        Thu: createCell('16:30 - 19:30', 'التداول النشط (جلسة نيويورك) + تدوين', 'trading'),
+                        Fri: createCell('16:30 - 19:30', 'التداول النشط + إغلاق صفقات الأسبوع', 'trading'),
+                        Sat: createCell('17:00 - 17:30', 'تعلم الإنجليزية 30 دقيقة 🇬🇧', 'personal'),
+                        Sun: createCell('16:30 - 17:00', 'تعلم الإنجليزية 30 دقيقة 🇬🇧', 'personal')
+                    },
+                    {
+                        id: 'n5',
+                        Mon: createCell('19:30 - 20:00', 'تعلم الإنجليزية 30 دقيقة 🇬🇧', 'personal'),
+                        Tue: createCell('19:30 - 20:00', 'تعلم الإنجليزية 30 دقيقة 🇬🇧', 'personal'),
+                        Wed: createCell('19:30 - 20:00', 'تعلم الإنجليزية 30 دقيقة 🇬🇧', 'personal'),
+                        Thu: createCell('19:30 - 20:00', 'تعلم الإنجليزية 30 دقيقة 🇬🇧', 'personal'),
+                        Fri: createCell('19:30 - 20:00', 'تعلم الإنجليزية 30 دقيقة 🇬🇧', 'personal'),
+                        Sat: createCell('17:30 - 23:30', 'يوم راحة من العمل + استرخاء', 'sleep'),
+                        Sun: createCell('17:00 - 21:00', 'تجهيز خطة التداول لأسبوع الصباح القادم', 'trading')
+                    },
+                    {
+                        id: 'n6',
+                        Mon: createCell('20:00 - 20:30', 'عشاء والاستعداد للانطلاق', 'personal'),
+                        Tue: createCell('20:00 - 20:30', 'عشاء والاستعداد للانطلاق', 'personal'),
+                        Wed: createCell('20:00 - 20:30', 'عشاء والاستعداد للانطلاق', 'personal'),
+                        Thu: createCell('20:00 - 20:30', 'عشاء والاستعداد للانطلاق', 'personal'),
+                        Fri: createCell('20:00 - 20:30', 'عشاء والاستعداد للانطلاق', 'personal'),
+                        Sat: createCell('23:30 - 09:00', 'نوم ليلي مريح', 'sleep'),
+                        Sun: createCell('21:00 - 04:00', 'نوم مبكر استعداداً لأسبوع الصباح', 'sleep')
+                    },
+                    {
+                        id: 'n7',
+                        Mon: createCell('20:30 - 22:00', 'الطريق إلى العمل (1.5 ساعة)', 'work'),
+                        Tue: createCell('20:30 - 22:00', 'الطريق إلى العمل (1.5 ساعة)', 'work'),
+                        Wed: createCell('20:30 - 22:00', 'الطريق إلى العمل (1.5 ساعة)', 'work'),
+                        Thu: createCell('20:30 - 22:00', 'الطريق إلى العمل (1.5 ساعة)', 'work'),
+                        Fri: createCell('20:30 - 22:00', 'الطريق إلى العمل (1.5 ساعة)', 'work'),
+                        Sat: createCell('---', 'نهاية اليوم', 'sleep'),
+                        Sun: createCell('---', 'نهاية اليوم', 'sleep')
+                    },
+                    {
+                        id: 'n8',
+                        Mon: createCell('22:00 - 06:00', 'ساعات العمل (Shift الليل)', 'work'),
+                        Tue: createCell('22:00 - 06:00', 'ساعات العمل (Shift الليل)', 'work'),
+                        Wed: createCell('22:00 - 06:00', 'ساعات العمل (Shift الليل)', 'work'),
+                        Thu: createCell('22:00 - 06:00', 'ساعات العمل (Shift الليل)', 'work'),
+                        Fri: createCell('22:00 - 06:00', 'ساعات العمل (Shift الليل)', 'work'),
+                        Sat: createCell('---', '---', 'sleep'),
+                        Sun: createCell('---', '---', 'sleep')
+                    }
+                ];
+            }
+        }
+
+        const EMBEDDED_SCHEDULE_STATE = {"activeShift":"night","mobileDayFilter":"ALL","selectedMentalDay":"Mon","schedules":{"morning":[{"id":"m1","Mon":{"time":"04:00 - 04:30","activity":"الاستيقاظ والاستعداد للعمل","category":"personal","done":false},"Tue":{"time":"04:00 - 04:30","activity":"الاستيقاظ والاستعداد للعمل","category":"personal","done":false},"Wed":{"time":"04:00 - 04:30","activity":"الاستيقاظ والاستعداد للعمل","category":"personal","done":false},"Thu":{"time":"04:00 - 04:30","activity":"الاستيقاظ والاستعداد للعمل","category":"personal","done":false},"Fri":{"time":"04:00 - 04:30","activity":"الاستيقاظ والاستعداد للعمل","category":"personal","done":false},"Sat":{"time":"08:30 - 09:30","activity":"استيقاظ مريح + فطور (عطلة)","category":"sleep","done":false},"Sun":{"time":"08:30 - 09:30","activity":"استيقاظ مريح + فطور (عطلة)","category":"sleep","done":false}},{"id":"m2","Mon":{"time":"04:30 - 06:00","activity":"الطريق إلى العمل (1.5 ساعة)","category":"work","done":false},"Tue":{"time":"04:30 - 06:00","activity":"الطريق إلى العمل (1.5 ساعة)","category":"work","done":false},"Wed":{"time":"04:30 - 06:00","activity":"الطريق إلى العمل (1.5 ساعة)","category":"work","done":false},"Thu":{"time":"04:30 - 06:00","activity":"الطريق إلى العمل (1.5 ساعة)","category":"work","done":false},"Fri":{"time":"04:30 - 06:00","activity":"الطريق إلى العمل (1.5 ساعة)","category":"work","done":false},"Sat":{"time":"10:00 - 12:00","activity":"مراجعة صفقات الأسبوع وتدوين الأخطاء","category":"trading","done":false},"Sun":{"time":"10:00 - 12:00","activity":"التحضير الأسبوعي: دعم ومقاومة + أخبار","category":"trading","done":false}},{"id":"m3","Mon":{"time":"06:00 - 14:00","activity":"ساعات العمل (Shift الصباح)","category":"work","done":false},"Tue":{"time":"06:00 - 14:00","activity":"ساعات العمل (Shift الصباح)","category":"work","done":false},"Wed":{"time":"06:00 - 14:00","activity":"ساعات العمل (Shift الصباح)","category":"work","done":false},"Thu":{"time":"06:00 - 14:00","activity":"ساعات العمل (Shift الصباح)","category":"work","done":false},"Fri":{"time":"06:00 - 14:00","activity":"ساعات العمل (Shift الصباح)","category":"work","done":false},"Sat":{"time":"12:00 - 16:00","activity":"يوم راحة من العمل + غداء واسترخاء","category":"sleep","done":false},"Sun":{"time":"12:00 - 16:00","activity":"يوم راحة من العمل + وقت عائلي / ترفيه","category":"sleep","done":false}},{"id":"m4","Mon":{"time":"14:00 - 15:30","activity":"طريق العودة للمنزل (1.5 ساعة)","category":"work","done":false},"Tue":{"time":"14:00 - 15:30","activity":"طريق العودة للمنزل (1.5 ساعة)","category":"work","done":false},"Wed":{"time":"14:00 - 15:30","activity":"طريق العودة للمنزل (1.5 ساعة)","category":"work","done":false},"Thu":{"time":"14:00 - 15:30","activity":"طريق العودة للمنزل (1.5 ساعة)","category":"work","done":false},"Fri":{"time":"14:00 - 15:30","activity":"طريق العودة للمنزل (1.5 ساعة)","category":"work","done":false},"Sat":{"time":"16:00 - 16:30","activity":"تعلم الإنجليزية 30 دقيقة 🇬🇧","category":"personal","done":false},"Sun":{"time":"16:00 - 16:30","activity":"تعلم الإنجليزية 30 دقيقة 🇬🇧","category":"personal","done":false}},{"id":"m5","Mon":{"time":"15:30 - 16:30","activity":"غداء + قيلولة قصيرة لتجديد التركيز","category":"sleep","done":false},"Tue":{"time":"15:30 - 16:30","activity":"غداء + قيلولة قصيرة لتجديد التركيز","category":"sleep","done":false},"Wed":{"time":"15:30 - 16:30","activity":"غداء + قيلولة قصيرة لتجديد التركيز","category":"sleep","done":false},"Thu":{"time":"15:30 - 16:30","activity":"غداء + قيلولة قصيرة لتجديد التركيز","category":"sleep","done":false},"Fri":{"time":"15:30 - 16:30","activity":"غداء + قيلولة قصيرة لتجديد التركيز","category":"sleep","done":false},"Sat":{"time":"16:30 - 21:30","activity":"إراحة الذهن بعيداً عن الشارتات","category":"sleep","done":false},"Sun":{"time":"16:30 - 21:00","activity":"تجهيز خطة التداول لأسبوع العشية القادم","category":"trading","done":false}},{"id":"m6","Mon":{"time":"16:30 - 19:30","activity":"التداول النشط (جلسة نيويورك) + تدوين","category":"trading","done":false},"Tue":{"time":"16:30 - 19:30","activity":"التداول النشط (جلسة نيويورك) + تدوين","category":"trading","done":false},"Wed":{"time":"16:30 - 19:30","activity":"التداول النشط (جلسة نيويورك) + تدوين","category":"trading","done":false},"Thu":{"time":"16:30 - 19:30","activity":"التداول النشط (جلسة نيويورك) + تدوين","category":"trading","done":false},"Fri":{"time":"16:30 - 19:30","activity":"التداول النشط + إغلاق صفقات الأسبوع","category":"trading","done":false},"Sat":{"time":"21:30 - 23:00","activity":"عشاء واسترخاء حر","category":"personal","done":false},"Sun":{"time":"21:00 - 23:30","activity":"استرخاء وتهيئة للنوم","category":"sleep","done":false}},{"id":"m7","Mon":{"time":"19:30 - 20:00","activity":"تعلم الإنجليزية 30 دقيقة 🇬🇧","category":"personal","done":false},"Tue":{"time":"19:30 - 20:00","activity":"تعلم الإنجليزية 30 دقيقة 🇬🇧","category":"personal","done":false},"Wed":{"time":"19:30 - 20:00","activity":"تعلم الإنجليزية 30 دقيقة 🇬🇧","category":"personal","done":false},"Thu":{"time":"19:30 - 20:00","activity":"تعلم الإنجليزية 30 دقيقة 🇬🇧","category":"personal","done":false},"Fri":{"time":"19:30 - 20:00","activity":"تعلم الإنجليزية 30 دقيقة 🇬🇧","category":"personal","done":false},"Sat":{"time":"23:00 - 08:30","activity":"نوم عميق وتعويض الراحة","category":"sleep","done":false},"Sun":{"time":"23:30 - 08:00","activity":"نوم مريح (بداية أسبوع العشية غداً)","category":"sleep","done":false}},{"id":"m8","Mon":{"time":"20:00 - 04:00","activity":"عشاء خفيف + نوم عميق (7.5 ساعات)","category":"sleep","done":false},"Tue":{"time":"20:00 - 04:00","activity":"عشاء خفيف + نوم عميق (7.5 ساعات)","category":"sleep","done":false},"Wed":{"time":"20:00 - 04:00","activity":"عشاء خفيف + نوم عميق (7.5 ساعات)","category":"sleep","done":false},"Thu":{"time":"20:00 - 04:00","activity":"عشاء خفيف + نوم عميق (7.5 ساعات)","category":"sleep","done":false},"Fri":{"time":"20:00 - 04:00","activity":"عشاء خفيف + نوم عميق (7.5 ساعات)","category":"sleep","done":false},"Sat":{"time":"---","activity":"نهاية اليوم","category":"sleep","done":false},"Sun":{"time":"---","activity":"نهاية اليوم","category":"sleep","done":false}}],"afternoon":[{"id":"a1","Mon":{"time":"00:30 - 08:00","activity":"نوم عميق (7.5 ساعات)","category":"sleep","done":false},"Tue":{"time":"00:30 - 08:00","activity":"نوم عميق (7.5 ساعات)","category":"sleep","done":false},"Wed":{"time":"00:30 - 08:00","activity":"نوم عميق (7.5 ساعات)","category":"sleep","done":false},"Thu":{"time":"00:30 - 08:00","activity":"نوم عميق (7.5 ساعات)","category":"sleep","done":false},"Fri":{"time":"00:30 - 08:00","activity":"نوم عميق (7.5 ساعات)","category":"sleep","done":false},"Sat":{"time":"00:30 - 09:00","activity":"نوم مريح وتعويض الأسبوع (عطلة)","category":"sleep","done":false},"Sun":{"time":"00:30 - 09:00","activity":"نوم مريح (عطلة)","category":"sleep","done":false}},{"id":"a2","Mon":{"time":"08:00 - 09:00","activity":"استيقاظ + فطور + قهوة الصباح","category":"personal","done":false},"Tue":{"time":"08:00 - 09:00","activity":"استيقاظ + فطور + قهوة الصباح","category":"personal","done":false},"Wed":{"time":"08:00 - 09:00","activity":"استيقاظ + فطور + قهوة الصباح","category":"personal","done":false},"Thu":{"time":"08:00 - 09:00","activity":"استيقاظ + فطور + قهوة الصباح","category":"personal","done":false},"Fri":{"time":"08:00 - 09:00","activity":"استيقاظ + فطور + قهوة الصباح","category":"personal","done":false},"Sat":{"time":"10:00 - 12:00","activity":"مراجعة صفقات الأسبوع وتدوين الدروس","category":"trading","done":false},"Sun":{"time":"10:00 - 12:00","activity":"تحليل السوق وتحديد المستويات الأسبوعية","category":"trading","done":false}},{"id":"a3","Mon":{"time":"09:00 - 11:30","activity":"التداول النشط (جلسة لندن) + تدوين","category":"trading","done":false},"Tue":{"time":"09:00 - 11:30","activity":"التداول النشط (جلسة لندن) + تدوين","category":"trading","done":false},"Wed":{"time":"09:00 - 11:30","activity":"التداول النشط (جلسة لندن) + تدوين","category":"trading","done":false},"Thu":{"time":"09:00 - 11:30","activity":"التداول النشط (جلسة لندن) + تدوين","category":"trading","done":false},"Fri":{"time":"09:00 - 11:30","activity":"التداول النشط (جلسة لندن) + تدوين","category":"trading","done":false},"Sat":{"time":"12:00 - 16:00","activity":"يوم راحة من العمل + وقت حر","category":"sleep","done":false},"Sun":{"time":"12:00 - 16:00","activity":"يوم راحة من العمل + استرخاء","category":"sleep","done":false}},{"id":"a4","Mon":{"time":"11:30 - 12:00","activity":"تعلم الإنجليزية 30 دقيقة 🇬🇧","category":"personal","done":false},"Tue":{"time":"11:30 - 12:00","activity":"تعلم الإنجليزية 30 دقيقة 🇬🇧","category":"personal","done":false},"Wed":{"time":"11:30 - 12:00","activity":"تعلم الإنجليزية 30 دقيقة 🇬🇧","category":"personal","done":false},"Thu":{"time":"11:30 - 12:00","activity":"تعلم الإنجليزية 30 دقيقة 🇬🇧","category":"personal","done":false},"Fri":{"time":"11:30 - 12:00","activity":"تعلم الإنجليزية 30 دقيقة 🇬🇧","category":"personal","done":false},"Sat":{"time":"16:00 - 16:30","activity":"تعلم الإنجليزية 30 دقيقة 🇬🇧","category":"personal","done":false},"Sun":{"time":"16:00 - 16:30","activity":"تعلم الإنجليزية 30 دقيقة 🇬🇧","category":"personal","done":false}},{"id":"a5","Mon":{"time":"12:00 - 12:30","activity":"غداء مبكر والاستعداد للانطلاق","category":"personal","done":false},"Tue":{"time":"12:00 - 12:30","activity":"غداء مبكر والاستعداد للانطلاق","category":"personal","done":false},"Wed":{"time":"12:00 - 12:30","activity":"غداء مبكر والاستعداد للانطلاق","category":"personal","done":false},"Thu":{"time":"12:00 - 12:30","activity":"غداء مبكر والاستعداد للانطلاق","category":"personal","done":false},"Fri":{"time":"12:00 - 12:30","activity":"غداء مبكر والاستعداد للانطلاق","category":"personal","done":false},"Sat":{"time":"16:30 - 22:00","activity":"إراحة الذهن والابتعاد عن الشارت","category":"sleep","done":false},"Sun":{"time":"16:30 - 22:00","activity":"تجهيز خطة التداول لأسبوع الليل القادم","category":"trading","done":false}},{"id":"a6","Mon":{"time":"12:30 - 14:00","activity":"الطريق إلى العمل (1.5 ساعة)","category":"work","done":false},"Tue":{"time":"12:30 - 14:00","activity":"الطريق إلى العمل (1.5 ساعة)","category":"work","done":false},"Wed":{"time":"12:30 - 14:00","activity":"الطريق إلى العمل (1.5 ساعة)","category":"work","done":false},"Thu":{"time":"12:30 - 14:00","activity":"الطريق إلى العمل (1.5 ساعة)","category":"work","done":false},"Fri":{"time":"12:30 - 14:00","activity":"الطريق إلى العمل (1.5 ساعة)","category":"work","done":false},"Sat":{"time":"22:00 - 00:30","activity":"عشاء واسترخاء","category":"sleep","done":false},"Sun":{"time":"22:00 - 00:30","activity":"عشاء واسترخاء","category":"sleep","done":false}},{"id":"a7","Mon":{"time":"14:00 - 22:00","activity":"ساعات العمل (Shift العشية)","category":"work","done":false},"Tue":{"time":"14:00 - 22:00","activity":"ساعات العمل (Shift العشية)","category":"work","done":false},"Wed":{"time":"14:00 - 22:00","activity":"ساعات العمل (Shift العشية)","category":"work","done":false},"Thu":{"time":"14:00 - 22:00","activity":"ساعات العمل (Shift العشية)","category":"work","done":false},"Fri":{"time":"14:00 - 22:00","activity":"ساعات العمل (Shift العشية)","category":"work","done":false},"Sat":{"time":"---","activity":"نهاية اليوم","category":"sleep","done":false},"Sun":{"time":"---","activity":"نهاية اليوم","category":"sleep","done":false}},{"id":"a8","Mon":{"time":"22:00 - 23:30","activity":"طريق العودة للمنزل (1.5 ساعة)","category":"work","done":false},"Tue":{"time":"22:00 - 23:30","activity":"طريق العودة للمنزل (1.5 ساعة)","category":"work","done":false},"Wed":{"time":"22:00 - 23:30","activity":"طريق العودة للمنزل (1.5 ساعة)","category":"work","done":false},"Thu":{"time":"22:00 - 23:30","activity":"طريق العودة للمنزل (1.5 ساعة)","category":"work","done":false},"Fri":{"time":"22:00 - 23:30","activity":"طريق العودة للمنزل (1.5 ساعة)","category":"work","done":false},"Sat":{"time":"---","activity":"---","category":"sleep","done":false},"Sun":{"time":"---","activity":"---","category":"sleep","done":false}}],"night":[{"id":"n1","Mon":{"time":"06:00 - 07:30","activity":"طريق العودة من العمل (1.5 ساعة)","category":"work","done":false},"Tue":{"time":"06:00 - 07:30","activity":"طريق العودة من العمل (1.5 ساعة)","category":"work","done":false},"Wed":{"time":"06:00 - 07:30","activity":"طريق العودة من العمل (1.5 ساعة)","category":"work","done":false},"Thu":{"time":"06:00 - 07:30","activity":"طريق العودة من العمل (1.5 ساعة)","category":"work","done":false},"Fri":{"time":"06:00 - 07:30","activity":"طريق العودة من العمل (1.5 ساعة)","category":"work","done":false},"Sat":{"time":"06:00 - 07:30","activity":"طريق العودة من آخر ليلة عمل","category":"work","done":false},"Sun":{"time":"09:00 - 10:30","activity":"استيقاظ مريح + فطور (عطلة)","category":"sleep","done":false}},{"id":"n2","Mon":{"time":"07:30 - 15:30","activity":"وجبة خفيفة + نوم عميق (7.5 ساعات)","category":"sleep","done":false},"Tue":{"time":"07:30 - 15:30","activity":"وجبة خفيفة + نوم عميق (7.5 ساعات)","category":"sleep","done":false},"Wed":{"time":"07:30 - 15:30","activity":"وجبة خفيفة + نوم عميق (7.5 ساعات)","category":"sleep","done":false},"Thu":{"time":"07:30 - 15:30","activity":"وجبة خفيفة + نوم عميق (7.5 ساعات)","category":"sleep","done":false},"Fri":{"time":"07:30 - 15:30","activity":"وجبة خفيفة + نوم عميق (7.5 ساعات)","category":"sleep","done":false},"Sat":{"time":"07:30 - 14:30","activity":"نوم وتعويض سهر الأسبوع","category":"sleep","done":false},"Sun":{"time":"10:30 - 12:30","activity":"التحضير الأسبوعي: دعم ومقاومة + أخبار","category":"trading","done":false}},{"id":"n3","Mon":{"time":"15:30 - 16:30","activity":"استيقاظ + غداء + قهوة التركيز","category":"personal","done":false},"Tue":{"time":"15:30 - 16:30","activity":"استيقاظ + غداء + قهوة التركيز","category":"personal","done":false},"Wed":{"time":"15:30 - 16:30","activity":"استيقاظ + غداء + قهوة التركيز","category":"personal","done":false},"Thu":{"time":"15:30 - 16:30","activity":"استيقاظ + غداء + قهوة التركيز","category":"personal","done":false},"Fri":{"time":"15:30 - 16:30","activity":"استيقاظ + غداء + قهوة التركيز","category":"personal","done":false},"Sat":{"time":"15:00 - 17:00","activity":"مراجعة صفقات الأسبوع وتدوين الأخطاء","category":"trading","done":false},"Sun":{"time":"12:30 - 16:30","activity":"يوم راحة من العمل + وقت حر","category":"sleep","done":false}},{"id":"n4","Mon":{"time":"16:30 - 19:30","activity":"التداول النشط (جلسة نيويورك) + تدوين","category":"trading","done":false},"Tue":{"time":"16:30 - 19:30","activity":"التداول النشط (جلسة نيويورك) + تدوين","category":"trading","done":false},"Wed":{"time":"16:30 - 19:30","activity":"التداول النشط (جلسة نيويورك) + تدوين","category":"trading","done":false},"Thu":{"time":"16:30 - 19:30","activity":"التداول النشط (جلسة نيويورك) + تدوين","category":"trading","done":false},"Fri":{"time":"16:30 - 19:30","activity":"التداول النشط + إغلاق صفقات الأسبوع","category":"trading","done":false},"Sat":{"time":"17:00 - 17:30","activity":"تعلم الإنجليزية 30 دقيقة 🇬🇧","category":"personal","done":false},"Sun":{"time":"16:30 - 17:00","activity":"تعلم الإنجليزية 30 دقيقة 🇬🇧","category":"personal","done":false}},{"id":"n5","Mon":{"time":"19:30 - 20:00","activity":"تعلم الإنجليزية 30 دقيقة 🇬🇧","category":"personal","done":false},"Tue":{"time":"19:30 - 20:00","activity":"تعلم الإنجليزية 30 دقيقة 🇬🇧","category":"personal","done":false},"Wed":{"time":"19:30 - 20:00","activity":"تعلم الإنجليزية 30 دقيقة 🇬🇧","category":"personal","done":false},"Thu":{"time":"19:30 - 20:00","activity":"تعلم الإنجليزية 30 دقيقة 🇬🇧","category":"personal","done":false},"Fri":{"time":"19:30 - 20:00","activity":"تعلم الإنجليزية 30 دقيقة 🇬🇧","category":"personal","done":false},"Sat":{"time":"17:30 - 23:30","activity":"يوم راحة من العمل + استرخاء","category":"sleep","done":false},"Sun":{"time":"17:00 - 21:00","activity":"تجهيز خطة التداول لأسبوع الصباح القادم","category":"trading","done":false}},{"id":"n6","Mon":{"time":"20:00 - 20:30","activity":"عشاء والاستعداد للانطلاق","category":"personal","done":false},"Tue":{"time":"20:00 - 20:30","activity":"عشاء والاستعداد للانطلاق","category":"personal","done":false},"Wed":{"time":"20:00 - 20:30","activity":"عشاء والاستعداد للانطلاق","category":"personal","done":false},"Thu":{"time":"20:00 - 20:30","activity":"عشاء والاستعداد للانطلاق","category":"personal","done":false},"Fri":{"time":"20:00 - 20:30","activity":"عشاء والاستعداد للانطلاق","category":"personal","done":false},"Sat":{"time":"23:30 - 09:00","activity":"نوم ليلي مريح","category":"sleep","done":false},"Sun":{"time":"21:00 - 04:00","activity":"نوم مبكر استعداداً لأسبوع الصباح","category":"sleep","done":false}},{"id":"n7","Mon":{"time":"20:30 - 22:00","activity":"الطريق إلى العمل (1.5 ساعة)","category":"work","done":false},"Tue":{"time":"20:30 - 22:00","activity":"الطريق إلى العمل (1.5 ساعة)","category":"work","done":false},"Wed":{"time":"20:30 - 22:00","activity":"الطريق إلى العمل (1.5 ساعة)","category":"work","done":false},"Thu":{"time":"20:30 - 22:00","activity":"الطريق إلى العمل (1.5 ساعة)","category":"work","done":false},"Fri":{"time":"20:30 - 22:00","activity":"الطريق إلى العمل (1.5 ساعة)","category":"work","done":false},"Sat":{"time":"---","activity":"نهاية اليوم","category":"sleep","done":false},"Sun":{"time":"---","activity":"نهاية اليوم","category":"sleep","done":false}},{"id":"n8","Mon":{"time":"22:00 - 06:00","activity":"ساعات العمل (Shift الليل)","category":"work","done":false},"Tue":{"time":"22:00 - 06:00","activity":"ساعات العمل (Shift الليل)","category":"work","done":false},"Wed":{"time":"22:00 - 06:00","activity":"ساعات العمل (Shift الليل)","category":"work","done":false},"Thu":{"time":"22:00 - 06:00","activity":"ساعات العمل (Shift الليل)","category":"work","done":false},"Fri":{"time":"22:00 - 06:00","activity":"ساعات العمل (Shift الليل)","category":"work","done":false},"Sat":{"time":"---","activity":"---","category":"sleep","done":false},"Sun":{"time":"---","activity":"---","category":"sleep","done":false}}]},"mentalChecks":{"morning":{"Mon":{"energy":"high","sessionActive":true,"lossLimitOk":true,"calmState":true},"Tue":{"energy":"high","sessionActive":true,"lossLimitOk":true,"calmState":true},"Wed":{"energy":"high","sessionActive":true,"lossLimitOk":true,"calmState":true},"Thu":{"energy":"high","sessionActive":true,"lossLimitOk":true,"calmState":true},"Fri":{"energy":"high","sessionActive":true,"lossLimitOk":true,"calmState":true},"Sat":{"energy":"low","sessionActive":false,"lossLimitOk":true,"calmState":true},"Sun":{"energy":"high","sessionActive":false,"lossLimitOk":true,"calmState":true}},"afternoon":{"Mon":{"energy":"high","sessionActive":true,"lossLimitOk":true,"calmState":true},"Tue":{"energy":"high","sessionActive":true,"lossLimitOk":true,"calmState":true},"Wed":{"energy":"high","sessionActive":true,"lossLimitOk":true,"calmState":true},"Thu":{"energy":"high","sessionActive":true,"lossLimitOk":true,"calmState":true},"Fri":{"energy":"high","sessionActive":true,"lossLimitOk":true,"calmState":true},"Sat":{"energy":"low","sessionActive":false,"lossLimitOk":true,"calmState":true},"Sun":{"energy":"high","sessionActive":false,"lossLimitOk":true,"calmState":true}},"night":{"Mon":{"energy":"high","sessionActive":true,"lossLimitOk":true,"calmState":true},"Tue":{"energy":"high","sessionActive":true,"lossLimitOk":true,"calmState":true},"Wed":{"energy":"high","sessionActive":true,"lossLimitOk":true,"calmState":true},"Thu":{"energy":"high","sessionActive":true,"lossLimitOk":true,"calmState":true},"Fri":{"energy":"high","sessionActive":true,"lossLimitOk":true,"calmState":true},"Sat":{"energy":"low","sessionActive":false,"lossLimitOk":true,"calmState":true},"Sun":{"energy":"high","sessionActive":false,"lossLimitOk":true,"calmState":true}}}};
+
+        function createDefaultMentalChecks() {
+            const obj = {};
+            DAYS.forEach(d => {
+                obj[d.key] = {
+                    energy: d.key === 'Sat' ? 'low' : 'high',
+                    sessionActive: !d.isWeekend,
+                    lossLimitOk: true,
+                    calmState: true
+                };
+            });
+            return obj;
+        }
+
+        let scheduleState = {
+            activeShift: 'morning',
+            mobileDayFilter: 'ALL',
+            selectedMentalDay: 'Mon',
+            schedules: {
+                morning: buildDefaultShiftRows('morning'),
+                afternoon: buildDefaultShiftRows('afternoon'),
+                night: buildDefaultShiftRows('night')
+            },
+            mentalChecks: {
+                morning: createDefaultMentalChecks(),
+                afternoon: createDefaultMentalChecks(),
+                night: createDefaultMentalChecks()
+            }
+        };
+
+        let editingContext = { rowIndex: null, dayKey: null };
+
+        window.onload = function() {
+            loadScheduleState();
+            renderAll();
+        };
+
+        function loadScheduleState() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                if (raw) {
+                    const parsed = JSON.parse(raw);
+                    scheduleState = {
+                        ...scheduleState,
+                        ...parsed,
+                        schedules: {
+                            morning: parsed.schedules?.morning || buildDefaultShiftRows('morning'),
+                            afternoon: parsed.schedules?.afternoon || buildDefaultShiftRows('afternoon'),
+                            night: parsed.schedules?.night || buildDefaultShiftRows('night')
+                        },
+                        mentalChecks: {
+                            morning: { ...createDefaultMentalChecks(), ...(parsed.mentalChecks?.morning || {}) },
+                            afternoon: { ...createDefaultMentalChecks(), ...(parsed.mentalChecks?.afternoon || {}) },
+                            night: { ...createDefaultMentalChecks(), ...(parsed.mentalChecks?.night || {}) }
+                        }
+                    };
+                } else if (EMBEDDED_SCHEDULE_STATE) {
+                    scheduleState = {
+                        ...scheduleState,
+                        ...EMBEDDED_SCHEDULE_STATE,
+                        mentalChecks: {
+                            morning: { ...createDefaultMentalChecks(), ...(EMBEDDED_SCHEDULE_STATE.mentalChecks?.morning || {}) },
+                            afternoon: { ...createDefaultMentalChecks(), ...(EMBEDDED_SCHEDULE_STATE.mentalChecks?.afternoon || {}) },
+                            night: { ...createDefaultMentalChecks(), ...(EMBEDDED_SCHEDULE_STATE.mentalChecks?.night || {}) }
+                        }
+                    };
+                    saveScheduleState();
+                }
+            } catch (e) {
+                console.error('Error loading schedule:', e);
+            }
+        }
+
+        function saveScheduleState() {
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(scheduleState));
+            } catch (e) {
+                console.error('Error saving schedule:', e);
+            }
+        }
+
+        function switchShift(shiftKey) {
+            scheduleState.activeShift = shiftKey;
+            saveScheduleState();
+            renderAll();
+        }
+
+        function setMobileDayFilter(dayKey) {
+            scheduleState.mobileDayFilter = dayKey;
+            if (dayKey !== 'ALL') {
+                scheduleState.selectedMentalDay = dayKey;
+            }
+            renderAll();
+        }
+
+        function renderAll() {
+            renderShiftTabs();
+            renderBanner();
+            renderMentalCheck();
+            renderMobileDayFilter();
+            renderTable();
+        }
+
+        function renderShiftTabs() {
+            const shifts = ['morning', 'afternoon', 'night'];
+            const activeStyles = {
+                morning: 'bg-amber-500/20 border-amber-400 text-amber-200 shadow-lg shadow-amber-500/10',
+                afternoon: 'bg-sky-500/20 border-sky-400 text-sky-200 shadow-lg shadow-sky-500/10',
+                night: 'bg-indigo-500/20 border-indigo-400 text-indigo-200 shadow-lg shadow-indigo-500/10'
+            };
+
+            shifts.forEach(s => {
+                const btn = document.getElementById('btn-shift-' + s);
+                if (!btn) return;
+                const isActive = scheduleState.activeShift === s;
+                btn.className = `p-4 rounded-2xl border-2 text-right transition flex items-center justify-between gap-3 ${
+                    isActive
+                        ? activeStyles[s]
+                        : 'bg-cardBg border-cardBorder text-slate-400 hover:border-slate-700 hover:text-slate-200'
+                }`;
+            });
+        }
+
+        function renderBanner() {
+            const info = SHIFT_INFO[scheduleState.activeShift] || SHIFT_INFO.morning;
+            const titleEl = document.getElementById('shift-banner-title');
+            const descEl = document.getElementById('shift-banner-desc');
+            if (titleEl) titleEl.textContent = info.title;
+            if (descEl) descEl.textContent = info.desc;
+        }
+
+        function getActiveMentalDayData() {
+            const shift = scheduleState.activeShift;
+            const day = scheduleState.selectedMentalDay || 'Mon';
+            if (!scheduleState.mentalChecks[shift]) {
+                scheduleState.mentalChecks[shift] = createDefaultMentalChecks();
+            }
+            if (!scheduleState.mentalChecks[shift][day]) {
+                scheduleState.mentalChecks[shift][day] = {
+                    energy: day === 'Sat' ? 'low' : 'high',
+                    sessionActive: day !== 'Sat' && day !== 'Sun',
+                    lossLimitOk: true,
+                    calmState: true
+                };
+            }
+            return scheduleState.mentalChecks[shift][day];
+        }
+
+        function changeMentalCheckDay(dayKey) {
+            scheduleState.selectedMentalDay = dayKey;
+            saveScheduleState();
+            renderMentalCheck();
+        }
+
+        function setMentalEnergy(level) {
+            const data = getActiveMentalDayData();
+            data.energy = level;
+            saveScheduleState();
+            renderMentalCheck();
+        }
+
+        function toggleMentalCheckItem(field) {
+            const data = getActiveMentalDayData();
+            data[field] = !data[field];
+            saveScheduleState();
+            renderMentalCheck();
+        }
+
+        function renderMentalCheck() {
+            const daySelect = document.getElementById('mental-day-select');
+            if (daySelect) {
+                daySelect.value = scheduleState.selectedMentalDay || 'Mon';
+            }
+
+            const data = getActiveMentalDayData();
+
+            const energyStyles = {
+                high: 'bg-emerald-500/20 border-emerald-400 text-emerald-200 shadow-md shadow-emerald-500/10',
+                medium: 'bg-amber-500/20 border-amber-400 text-amber-200 shadow-md shadow-amber-500/10',
+                low: 'bg-rose-500/20 border-rose-400 text-rose-200 shadow-md shadow-rose-500/10'
+            };
+
+            ['high', 'medium', 'low'].forEach(lvl => {
+                const btn = document.getElementById('btn-energy-' + lvl);
+                if (!btn) return;
+                const isSelected = data.energy === lvl;
+                btn.className = `p-2.5 rounded-xl border text-right transition flex items-center gap-2 text-xs font-bold ${
+                    isSelected
+                        ? energyStyles[lvl]
+                        : 'bg-slate-900/90 border-slate-800 text-slate-400 hover:border-slate-700 hover:text-slate-200'
+                }`;
+            });
+
+            const chkSession = document.getElementById('chk-session');
+            const chkLoss = document.getElementById('chk-losslimit');
+            const chkCalm = document.getElementById('chk-calm');
+
+            if (chkSession) chkSession.checked = !!data.sessionActive;
+            if (chkLoss) chkLoss.checked = !!data.lossLimitOk;
+            if (chkCalm) chkCalm.checked = !!data.calmState;
+
+            const signalBanner = document.getElementById('mental-signal-banner');
+            const signalText = document.getElementById('mental-signal-text');
+            const signalSub = document.getElementById('mental-signal-sub');
+
+            if (signalBanner && signalText && signalSub) {
+                if (data.energy === 'low' || !data.lossLimitOk || !data.calmState) {
+                    signalBanner.className = 'p-3 rounded-xl border bg-rose-950/50 border-rose-500/50 text-rose-200 text-xs sm:text-sm font-black flex items-center justify-between gap-2 transition-all';
+                    signalText.textContent = '🔴 إشارة حمراء: ممنوع التداول الآن';
+                    signalSub.textContent = 'الأولوية للراحة والنوم أو حماية حد الخسائر';
+                } else if (data.energy === 'medium' || !data.sessionActive) {
+                    signalBanner.className = 'p-3 rounded-xl border bg-amber-950/50 border-amber-500/50 text-amber-200 text-xs sm:text-sm font-black flex items-center justify-between gap-2 transition-all';
+                    signalText.textContent = '🟡 إشارة صفراء: تداول بحذر شديد';
+                    signalSub.textContent = 'أقصى حد صفقة واحدة بتركيز عالٍ';
+                } else {
+                    signalBanner.className = 'p-3 rounded-xl border bg-emerald-950/50 border-emerald-500/50 text-emerald-200 text-xs sm:text-sm font-black flex items-center justify-between gap-2 transition-all';
+                    signalText.textContent = '🟢 إشارة خضراء: جاهز للتداول المنضبط';
+                    signalSub.textContent = 'التزم بالخطة ووقف الخسارة';
+                }
+            }
+        }
+
+        function renderMobileDayFilter() {
+            const container = document.getElementById('mobile-day-filter');
+            if (!container) return;
+
+            const filters = [{ key: 'ALL', label: 'كل الأسبوع (7)' }, ...DAYS];
+            container.innerHTML = '';
+
+            filters.forEach(f => {
+                const isSelected = scheduleState.mobileDayFilter === f.key;
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.onclick = () => setMobileDayFilter(f.key);
+                btn.className = isSelected
+                    ? 'px-3 py-1.5 rounded-xl bg-emerald-600 text-white border border-emerald-400 whitespace-nowrap transition'
+                    : 'px-3 py-1.5 rounded-xl bg-cardBg text-slate-400 border border-cardBorder hover:text-white whitespace-nowrap transition';
+                btn.textContent = f.label;
+                container.appendChild(btn);
+            });
+        }
+
+        function getCategoryStyles(category) {
+            switch (category) {
+                case 'work':
+                    return 'bg-rose-500/15 border-rose-500/35 text-rose-200 hover:border-rose-400';
+                case 'sleep':
+                    return 'bg-indigo-500/15 border-indigo-500/35 text-indigo-200 hover:border-indigo-400';
+                case 'trading':
+                    return 'bg-emerald-500/15 border-emerald-500/35 text-emerald-200 hover:border-emerald-400';
+                case 'personal':
+                default:
+                    return 'bg-sky-500/15 border-sky-500/35 text-sky-200 hover:border-sky-400';
+            }
+        }
+
+        function renderTable() {
+            const rows = scheduleState.schedules[scheduleState.activeShift] || [];
+            const headRow = document.getElementById('table-head-row');
+            const tbody = document.getElementById('schedule-tbody');
+
+            const visibleDays = scheduleState.mobileDayFilter === 'ALL'
+                ? DAYS
+                : DAYS.filter(d => d.key === scheduleState.mobileDayFilter);
+
+            // Adjust min-width when single day is selected on mobile
+            const tableEl = document.getElementById('schedule-table');
+            tableEl.style.minWidth = visibleDays.length === 1 ? '100%' : '1050px';
+
+            // Header
+            headRow.innerHTML = `<th class="py-3.5 px-3 text-center w-14 border-l border-slate-800">#</th>`;
+            visibleDays.forEach(d => {
+                const bgClass = d.isWeekend ? 'bg-amber-500/10 text-amber-300' : 'text-slate-200';
+                headRow.innerHTML += `
+                    <th class="py-3.5 px-3 text-right border-l border-slate-800 ${bgClass}">
+                        <div class="flex items-center justify-between">
+                            <span>${d.label}</span>
+                            <span class="text-[10px] font-normal opacity-70">${d.isWeekend ? 'عطلة' : 'عمل'}</span>
+                        </div>
+                    </th>
+                `;
+            });
+            headRow.innerHTML += `<th class="py-3.5 px-2 text-center w-12">حذف</th>`;
+
+            // Rows & Progress Calculation
+            tbody.innerHTML = '';
+            let totalTasks = 0;
+            let doneTasks = 0;
+
+            rows.forEach((row, rIndex) => {
+                const tr = document.createElement('tr');
+                tr.className = 'hover:bg-slate-900/40 transition';
+
+                let rowHTML = `
+                    <td class="py-2.5 px-2 text-center font-black text-slate-500 border-l border-slate-800 bg-slate-900/40">
+                        ${rIndex + 1}
+                    </td>
+                `;
+
+                visibleDays.forEach(d => {
+                    const cell = row[d.key] || createCell('---', 'اضغط للإضافة', 'personal');
+                    const isPlaceholder = cell.time === '---' && (cell.activity === '---' || cell.activity === 'نهاية اليوم');
+
+                    if (!isPlaceholder) {
+                        totalTasks++;
+                        if (cell.done) doneTasks++;
+                    }
+
+                    const cardStyle = isPlaceholder
+                        ? 'bg-slate-900/30 border-slate-800/60 text-slate-600 hover:border-slate-700'
+                        : getCategoryStyles(cell.category);
+
+                    rowHTML += `
+                        <td class="p-2 border-l border-slate-800 align-top">
+                            <div class="p-2.5 rounded-xl border transition relative group ${cardStyle} ${cell.done ? 'opacity-60' : ''}">
+                                <div class="flex items-center justify-between gap-1.5 mb-1">
+                                    <span onclick="openEditModal(${rIndex}, '${d.key}')" class="text-[11px] font-black tracking-wide cursor-pointer hover:underline" dir="ltr">
+                                        ${cell.time}
+                                    </span>
+                                    ${!isPlaceholder ? `
+                                        <input type="checkbox" ${cell.done ? 'checked' : ''} onchange="toggleCellDone(${rIndex}, '${d.key}')" title="تحديد كمكتمل" class="rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0 w-3.5 h-3.5 cursor-pointer">
+                                    ` : ''}
+                                </div>
+                                <div onclick="openEditModal(${rIndex}, '${d.key}')" class="text-xs font-bold leading-snug cursor-pointer ${cell.done ? 'line-through' : ''}">
+                                    ${cell.activity}
+                                </div>
+                            </div>
+                        </td>
+                    `;
+                });
+
+                rowHTML += `
+                    <td class="py-2.5 px-2 text-center">
+                        <button onclick="deleteRow(${rIndex})" title="حذف هذا الصف" class="text-slate-500 hover:text-rose-400 p-1.5 rounded-lg hover:bg-rose-500/10 transition">
+                            <i class="fa-solid fa-trash-can"></i>
+                        </button>
+                    </td>
+                `;
+
+                tr.innerHTML = rowHTML;
+                tbody.appendChild(tr);
+            });
+
+            // Also count hidden days if filtered on mobile
+            if (visibleDays.length < DAYS.length) {
+                totalTasks = 0;
+                doneTasks = 0;
+                rows.forEach(row => {
+                    DAYS.forEach(d => {
+                        const cell = row[d.key];
+                        if (cell && !(cell.time === '---' && (cell.activity === '---' || cell.activity === 'نهاية اليوم'))) {
+                            totalTasks++;
+                            if (cell.done) doneTasks++;
+                        }
+                    });
+                });
+            }
+
+            const pct = totalTasks > 0 ? Math.round((doneTasks / totalTasks) * 100) : 0;
+            document.getElementById('week-completion-badge').textContent = `نسبة إنجاز الأسبوع: ${pct}% (${doneTasks}/${totalTasks})`;
+            updateWeeklyConsistencyCard(rows, totalTasks, doneTasks, pct);
+        }
+
+        function updateWeeklyConsistencyCard(rows, totalTasks, doneTasks, pct) {
+            const shiftNames = {
+                morning: 'أسبوع الصباح (06:00 - 14:00)',
+                afternoon: 'أسبوع العشية (14:00 - 22:00)',
+                night: 'أسبوع الليل (22:00 - 06:00)'
+            };
+            const shiftLabelEl = document.getElementById('consistency-shift-label');
+            if (shiftLabelEl) shiftLabelEl.textContent = shiftNames[scheduleState.activeShift] || '';
+
+            const pctBadge = document.getElementById('consistency-percent-badge');
+            const fracEl = document.getElementById('consistency-fraction');
+            const barEl = document.getElementById('consistency-progress-bar');
+
+            if (pctBadge) pctBadge.textContent = pct + '%';
+            if (fracEl) fracEl.textContent = `${doneTasks} / ${totalTasks} فترة`;
+            if (barEl) barEl.style.width = pct + '%';
+
+            // Count Trading & English specific tasks across the 7 days
+            let tradingTotal = 0;
+            let tradingDone = 0;
+            let englishTotal = 0;
+            let englishDone = 0;
+
+            rows.forEach(row => {
+                DAYS.forEach(d => {
+                    const cell = row[d.key];
+                    if (!cell || (cell.time === '---' && (cell.activity === '---' || cell.activity === 'نهاية اليوم'))) return;
+
+                    if (cell.category === 'trading') {
+                        tradingTotal++;
+                        if (cell.done) tradingDone++;
+                    }
+                    if (cell.activity && (cell.activity.includes('الإنجليزية') || cell.activity.toLowerCase().includes('english'))) {
+                        englishTotal++;
+                        if (cell.done) englishDone++;
+                    }
+                });
+            });
+
+            const trCountEl = document.getElementById('habit-trading-count');
+            const trBarEl = document.getElementById('habit-trading-bar');
+            if (trCountEl) trCountEl.textContent = `${tradingDone}/${tradingTotal}`;
+            if (trBarEl) trBarEl.style.width = (tradingTotal > 0 ? Math.round((tradingDone / tradingTotal) * 100) : 0) + '%';
+
+            const enTarget = englishTotal > 0 ? englishTotal : 6;
+            const enCountEl = document.getElementById('habit-english-count');
+            const enBarEl = document.getElementById('habit-english-bar');
+            if (enCountEl) enCountEl.textContent = `${englishDone}/${enTarget}`;
+            if (enBarEl) enBarEl.style.width = (enTarget > 0 ? Math.min(100, Math.round((englishDone / enTarget) * 100)) : 0) + '%';
+
+            // Supportive status message without self-blame
+            const msgBox = document.getElementById('consistency-message-box');
+            const msgText = document.getElementById('consistency-message-text');
+            if (msgBox && msgText) {
+                if (pct >= 75) {
+                    msgBox.className = 'p-3 rounded-xl bg-emerald-950/40 border border-emerald-500/30 text-xs font-bold text-emerald-200 flex items-center gap-2';
+                    msgText.textContent = '🔥 انضباط ممتاز! توازن رائع بين العمل، التداول، وتعلم الإنجليزية.';
+                } else if (pct >= 40) {
+                    msgBox.className = 'p-3 rounded-xl bg-sky-950/40 border border-sky-500/30 text-xs font-bold text-sky-200 flex items-center gap-2';
+                    msgText.textContent = '💪 تقدم جيد رغم ضغط العمل والطريق! استمر بنفس الهدوء والمرونة.';
+                } else {
+                    msgBox.className = 'p-3 rounded-xl bg-slate-900/80 border border-slate-800 text-xs font-bold text-slate-300 flex items-center gap-2';
+                    msgText.textContent = '🛡️ أعطِ الأولوية للنوم والراحة بعد العمل، وعوّض المهام الإضافية في وقت فراغك بدون ضغط.';
+                }
+            }
+        }
+
+        function toggleCellDone(rowIndex, dayKey) {
+            const rows = scheduleState.schedules[scheduleState.activeShift];
+            if (!rows[rowIndex] || !rows[rowIndex][dayKey]) return;
+            rows[rowIndex][dayKey].done = !rows[rowIndex][dayKey].done;
+            saveScheduleState();
+            renderTable();
+        }
+
+        function openEditModal(rowIndex, dayKey) {
+            const rows = scheduleState.schedules[scheduleState.activeShift];
+            const cell = rows[rowIndex][dayKey] || createCell('', '', 'personal');
+            const dayObj = DAYS.find(d => d.key === dayKey);
+
+            editingContext = { rowIndex, dayKey };
+            document.getElementById('edit-modal-title').textContent = `تعديل فترة يوم ${dayObj ? dayObj.label : dayKey}`;
+            document.getElementById('edit-time-input').value = cell.time === '---' ? '' : cell.time;
+            document.getElementById('edit-activity-input').value = (cell.activity === '---' || cell.activity === 'نهاية اليوم') ? '' : cell.activity;
+            document.getElementById('edit-category-input').value = cell.category || 'personal';
+            document.getElementById('edit-apply-weekdays').checked = false;
+
+            document.getElementById('edit-cell-modal').classList.remove('hidden');
+        }
+
+        function closeEditModal() {
+            document.getElementById('edit-cell-modal').classList.add('hidden');
+        }
+
+        function saveCellEdit() {
+            const { rowIndex, dayKey } = editingContext;
+            if (rowIndex === null || !dayKey) return;
+
+            const timeVal = document.getElementById('edit-time-input').value.trim() || '---';
+            const activityVal = document.getElementById('edit-activity-input').value.trim() || '---';
+            const categoryVal = document.getElementById('edit-category-input').value;
+            const applyAllWeekdays = document.getElementById('edit-apply-weekdays').checked;
+
+            const rows = scheduleState.schedules[scheduleState.activeShift];
+
+            if (applyAllWeekdays) {
+                ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'].forEach(wd => {
+                    const prevDone = rows[rowIndex][wd]?.done || false;
+                    rows[rowIndex][wd] = { time: timeVal, activity: activityVal, category: categoryVal, done: prevDone };
+                });
+                showToast('تم تطبيق التعديل على جميع أيام العمل (الإثنين - الجمعة)');
+            } else {
+                const prevDone = rows[rowIndex][dayKey]?.done || false;
+                rows[rowIndex][dayKey] = { time: timeVal, activity: activityVal, category: categoryVal, done: prevDone };
+                showToast('تم حفظ التعديل بنجاح');
+            }
+
+            saveScheduleState();
+            closeEditModal();
+            renderTable();
+        }
+
+        function openAddRowModal() {
+            document.getElementById('new-row-time').value = '';
+            document.getElementById('new-row-activity').value = '';
+            document.getElementById('new-row-category').value = 'personal';
+            document.getElementById('add-row-modal').classList.remove('hidden');
+        }
+
+        function closeAddRowModal() {
+            document.getElementById('add-row-modal').classList.add('hidden');
+        }
+
+        function confirmAddRow() {
+            const timeVal = document.getElementById('new-row-time').value.trim() || '20:00 - 21:00';
+            const activityVal = document.getElementById('new-row-activity').value.trim() || 'نشاط إضافي';
+            const categoryVal = document.getElementById('new-row-category').value;
+
+            const newRow = { id: 'row_' + Date.now() };
+            DAYS.forEach(d => {
+                newRow[d.key] = createCell(timeVal, activityVal, categoryVal);
+            });
+
+            scheduleState.schedules[scheduleState.activeShift].push(newRow);
+            saveScheduleState();
+            closeAddRowModal();
+            renderTable();
+            showToast('تمت إضافة الفترة الجديدة للجدول');
+        }
+
+        function deleteRow(rowIndex) {
+            const rows = scheduleState.schedules[scheduleState.activeShift];
+            if (rows.length <= 1) {
+                showToast('يجب الإبقاء على صف واحد على الأقل في الجدول');
+                return;
+            }
+            rows.splice(rowIndex, 1);
+            saveScheduleState();
+            renderTable();
+            showToast('تم حذف الصف من الجدول');
+        }
+
+        function openResetModal() {
+            document.getElementById('reset-modal').classList.remove('hidden');
+        }
+
+        function closeResetModal() {
+            document.getElementById('reset-modal').classList.add('hidden');
+        }
+
+        function confirmResetCurrentShift() {
+            const active = scheduleState.activeShift;
+            scheduleState.schedules[active] = buildDefaultShiftRows(active);
+            scheduleState.mentalChecks[active] = createDefaultMentalChecks();
+            saveScheduleState();
+            closeResetModal();
+            renderAll();
+            showToast('تمت استعادة الجدول الافتراضي لهذا الأسبوع');
+        }
+
+        let toastTimeout;
+        function showToast(msg) {
+            const box = document.getElementById('toast-box');
+            const msgEl = document.getElementById('toast-message');
+            if (!box || !msgEl) return;
+            msgEl.textContent = msg;
+            box.classList.remove('hidden');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                box.classList.add('hidden');
+            }, 3000);
+        }
+
+        function downloadScheduleHTML() {
+            let rawHTML = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+            const serialized = JSON.stringify(scheduleState);
+            rawHTML = rawHTML.replace(
+                /const EMBEDDED_SCHEDULE_STATE = .*?;/,
+                `const EMBEDDED_SCHEDULE_STATE = ${serialized};`
+            );
+
+            const blob = new Blob([rawHTML], { type: "text/html;charset=utf-8" });
+            const link = document.createElement("a");
+            link.href = URL.createObjectURL(blob);
+            link.download = "shift_schedule_tracker.html";
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            showToast('تم تنزيل المنصة على جهازك مع حفظ جميع تعديلاتك!');
+        }
+    </script>
+    <!-- باقي JavaScript ديالك -->
+    
+    <!-- ⬇️ ⬇️ ⬇️ زيد هاد الكود هنا ⬇️ ⬇️ ⬇️ -->
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('./sw.js')
+            .then(reg => console.log('✅ Service Worker مسجل'))
+            .catch(err => console.log('❌ فشل:', err));
+        });
+      }
+    </script>
+    <!-- ⬆️ ⬆️ ⬆️ حتى هنا ⬆️ ⬆️ ⬆️ -->
+    
+</body>
+</html>
